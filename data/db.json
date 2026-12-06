@@ -1,0 +1,601 @@
+{
+ "editions": {
+  "2026-12-07": {
+   "ativacao": {
+    "fontes": [
+     {
+      "nome": "Marketing Week: blog de Natal 2026",
+      "url": "https://www.marketingweek.com/christmas-blog-2026/"
+     }
+    ],
+    "imagem": {
+     "alt": "Dois entregadores tiram uma caixa de poltrona de uma van branca com a marca Just Seats by DFS.",
+     "credito": "Imagem: DFS via Marketing Week",
+     "fonte": {
+      "nome": "Marketing Week",
+      "url": "https://www.marketingweek.com/christmas-blog-2026/"
+     },
+     "url": "/_blob/699a26cf5019c77c1e961d08f3b53a18.jpg"
+    },
+    "texto": "A marca de sofás e o app de delivery entregam cadeira extra em até 4 horas pra quem vai receber gente no Natal (piloto em Londres, Manchester e Glasgow). Resolveu um perrengue real em vez de só aparecer. Simples assim.",
+    "titulo": "DFS x Just Eat: Just Seats"
+   },
+   "capa": {
+    "alt": "Planície azul-clara coberta por cubos marfim idênticos sob céu azul-marinho; uma mão posiciona um bloco coral irregular que projeta uma longa sombra azul-marinho na diagonal.",
+    "conceito": "Um campo infinito de cubos idênticos, copiados, sem sombra. Uma mão coloca um único bloco coral, cortado à mão, e ele é o único objeto da paisagem que projeta sombra.",
+    "credito": "Ilustração gerada com IA (Nano Banana 2.1 via Magnific) na linguagem da coleção Além do Visível.",
+    "gif": "/_blob/fd173c6170e89ba5134f754eb4fc0ce7.gif",
+    "titulo": "Só o que é feito à mão faz sombra",
+    "url": "/_blob/124127057f599e5c270d029c51e93c90.jpg",
+    "video": "/_blob/106d6d66e89b3711a45e39c6efe76325.mp4"
+   },
+   "data": "2026-12-07",
+   "fontes_extra": [
+    {
+     "nome": "Promoview: Natal das marcas 2026",
+     "url": "https://www.promoview.com.br/natal-das-marcas-2026/"
+    },
+    {
+     "nome": "Cool Hunting: Miami Art Week",
+     "url": "https://coolhunting.com/design/the-glittering-mirage-what-miami-art-week-reveals-about-art-in-the-age-of-spectacle"
+    }
+   ],
+   "manchete": "A semana em que o \"feito por gente\" virou flex e esquecer o rótulo de IA passou a custar alcance.",
+   "numero": 0,
+   "olho": {
+    "fontes": [
+     {
+      "nome": "The Music Universe: a coleção de cards",
+      "url": "https://themusicuniverse.com/spotify-issues-trading-card-collection-for-2026-wrapped/"
+     }
+    ],
+    "imagem": {
+     "alt": "Cartas colecionáveis da coleção 2026 Wrapped x ESCO, com artistas como Kacey Musgraves, Tems, BigXthaPlug e Latin Mafia.",
+     "credito": "Imagem: Spotify / ESCO via The Music Universe",
+     "fonte": {
+      "nome": "The Music Universe",
+      "url": "https://themusicuniverse.com/spotify-issues-trading-card-collection-for-2026-wrapped/"
+     },
+     "url": "/_blob/a7c0085143d03d31efea022ee6a39550.jpg"
+    },
+    "texto": "O Spotify lançou com a ESCO trading cards físicos do Wrapped 2026. O dado sai da tela e vira objeto de guardar e trocar. Ativação pedindo souvenir? Taí.",
+    "titulo": "Dado pessoal virou coisa de colecionar"
+   },
+   "oportunidades": [
+    {
+     "cliente": "itau",
+     "movimento": "Auditar já o uso de IA fotorrealista no orgânico. E se vier pedido de retrospectiva, nada de carrossel de números: propor um \"twin\" financeiro que conecta gente por hábito.",
+     "sinal": "Rótulo de IA + alerta Wrapped"
+    },
+    {
+     "cliente": "boticario",
+     "movimento": "Levar o Aqua Splash como proposta de cenografia e embalagem 2027 antes da concorrência. E ainda dá tempo de um conteúdo rápido no código rosa/whimsy antes do dia 25.",
+     "sinal": "Aqua Splash + Natal torto"
+    },
+    {
+     "cliente": "seara",
+     "movimento": "Usar o Natal Luz de Gramado e as ações no aeroporto de Porto Alegre pra trocar a \"ceia perfeita\" pela \"ceia real\", com bagunça e tudo.",
+     "sinal": "Natal torto"
+    },
+    {
+     "cliente": "totvs",
+     "movimento": "Pitch de produção com versionamento por IA e conceito humano: o discurso de tecnologia da própria TOTVS aplicado na comunicação dela.",
+     "sinal": "Máquina de versões"
+    },
+    {
+     "cliente": "moet",
+     "movimento": "Réveillon e verão em Aqua Splash, com ativação que mostra a mão do artesão, o oposto da estética de IA. Referência: o que as marcas fizeram na Miami Art Week.",
+     "sinal": "Feito por gente + Aqua Splash"
+    }
+   ],
+   "periodo": "30 nov – 6 dez 2026",
+   "saturacao": {
+    "fontes": [
+     {
+      "nome": "NewEngen: tendências de Instagram",
+      "url": "https://newengen.com/insights/instagram-trends/"
+     },
+     {
+      "nome": "Ad Age",
+      "url": "https://adage.com/creativity/campaigns-commercials/"
+     }
+    ],
+    "imagem": {
+     "alt": "Sequência de telas verticais do Spotify Wrapped 2026, com o recurso Audio Twin.",
+     "credito": "Imagem: Spotify via Marketing-Interactive",
+     "fonte": {
+      "nome": "Marketing-Interactive",
+      "url": "https://www.marketing-interactive.com/spotify-wrapped-2026-has-brands-singing-their-own-tune"
+     },
+     "url": "/_blob/c69c99fa2057e4a5a915c011780009d8.jpg"
+    },
+    "texto": "Um dia depois do Spotify, todo mundo (empresa, biblioteca, universidade, prefeitura) postou a própria retrospectiva em slide com degradê. Até o Spotify mudou o foco pro \"Audio Twin\" e segurou os outdoors de dados. Se o cliente pedir, a resposta é não.",
+    "titulo": "Carrossel \"Wrapped\" de marca"
+   },
+   "sinais": [
+    {
+     "clientes": [
+      "itau",
+      "moet",
+      "seara"
+     ],
+     "fontes": [
+      {
+       "nome": "NationalWorld: Oxford e Cambridge",
+       "url": "https://www.nationalworld.com/news/slopaganda-meaning-oxford-word-of-the-year-2026-ai-9384856"
+      },
+      {
+       "nome": "Coca-Cola volta a usar atores reais",
+       "url": "https://www.deubombrasilia.com.br/post/coca-cola-volta-a-usar-atores-reais-em-comerciais-de-natal-apos-criticas-ao-uso-de-inteligencia-artificial/"
+      }
+     ],
+     "forca": "crescendo",
+     "imagem": {
+      "alt": "Uma folha marfim com quadrados azul-marinho repetidos, totalmente plana; uma mão puxa um fio coral e, por onde ele passa, a folha se ergue em dobras coral e pêssego.",
+      "tipo": "conceito",
+      "titulo": "Só o fio humano dá relevo",
+      "url": "/_blob/a35643f1906dcfa3fd065008167138e6.jpg"
+     },
+     "oque": "A Oxford coroou \"slopaganda\" (aquela propaganda de IA mal feita que entope o feed) e a Cambridge foi de \"human\". No meio disso, a Coca-Cola largou a IA generativa no Natal e voltou a filmar com gente de carne e osso nos EUA.",
+     "porque": "Mostrar a mão por trás do trabalho virou diferencial. Bastidor, maquete e processo agora são conteúdo, e isso é o que a gente faz todo dia.",
+     "titulo": "O \"feito por gente\" virou flex"
+    },
+    {
+     "clientes": [
+      "itau",
+      "boticario",
+      "seara",
+      "totvs",
+      "moet"
+     ],
+     "fontes": [
+      {
+       "nome": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      },
+      {
+       "nome": "Relevant Audience: o que mudou em 2/dez",
+       "url": "https://www.relevantaudience.com/meta/facebook-instagram-unlabelled-ai-content-recommendations/"
+      }
+     ],
+     "forca": "emergente",
+     "imagem": {
+      "alt": "Centenas de molduras marfim idênticas caem num abismo azul-marinho; só uma, com uma etiqueta coral em branco, sobe por um feixe de luz azul.",
+      "tipo": "conceito",
+      "titulo": "Só sobe quem tem etiqueta",
+      "url": "/_blob/e0bbc713304d4833c03895cb2b93c53d.jpg"
+     },
+     "oque": "Desde 2/dez, a Meta tira das recomendações do Instagram e do Facebook qualquer imagem realista feita com IA que chegar sem rótulo. Reincidiu? O perfil inteiro pode sumir das recomendações.",
+     "porque": "Não é papo de ética, é alcance do cliente. E tem uma brecha estética: ilustração e animação ficam fora da regra. Fotorrealismo virou decisão de risco.",
+     "titulo": "Sem rótulo de IA, sem alcance"
+    },
+    {
+     "clientes": [
+      "boticario",
+      "moet"
+     ],
+     "fontes": [
+      {
+       "nome": "Fast Company",
+       "url": "https://fastcompany.com/91648674/pantone-2027-color-of-the-year-aqua-splash"
+      },
+      {
+       "nome": "Dezeen",
+       "url": "https://www.dezeen.com/?p=2390397"
+      }
+     ],
+     "forca": "emergente",
+     "imagem": {
+      "alt": "Uma mão inclina uma xícara marfim e um fio de água azul inunda um enorme reservatório em terraços, sob uma faixa de céu coral. No canto, o chip Pantone 14-4812 TCX Aqua Splash.",
+      "selo": {
+       "alt": "Chip Pantone 14-4812 TCX Aqua Splash",
+       "codigo": "PANTONE 14-4812 TCX",
+       "hex": "#85CED1",
+       "nome": "Aqua Splash",
+       "url": "/_blob/d332d17edc20ea19e3ec6c54cbe33a42.png"
+      },
+      "tipo": "conceito",
+      "titulo": "Uma xícara que enche a paisagem",
+      "url": "/_blob/87c3f38596a75d5eacc9c49a9f2cdc16.jpg"
+     },
+     "oque": "Em 1/dez, a Pantone cravou o Aqua Splash (14-4812), um azul-esverdeado de piscina, como Cor do Ano 2027, e vendeu a escolha como antídoto pra vida de tela.",
+     "porque": "Depois de três anos de pêssego, marrom e branco, finalmente uma cor. Aval pra paleta saturada em cenografia, embalagem e verão.",
+     "titulo": "A cor voltou: Aqua Splash"
+    },
+    {
+     "clientes": [
+      "boticario",
+      "seara"
+     ],
+     "fontes": [
+      {
+       "nome": "Tendências de dezembro no TikTok",
+       "url": "https://tikaccss.com/blog/tiktok-viral-trends-december-2026"
+      },
+      {
+       "nome": "Mundo do Marketing",
+       "url": "https://mundodomarketing.com.br/tradicao-nostalgia-e-cultura-local-marcam-campanhas-de-fim-de-ano-pelo-mundo"
+      }
+     ],
+     "forca": "crescendo",
+     "imagem": {
+      "alt": "Uma torre torta de caixas coral, rosa e marfim projeta na parede azul-clara a sombra de um pinheiro perfeitamente simétrico.",
+      "tipo": "conceito",
+      "titulo": "A torta faz sombra perfeita",
+      "url": "/_blob/e46136c9260ed2c9da49b4f85ac4c36e.jpg"
+     },
+     "oque": "O TikTok decretou o \"Whimsy Christmas\": #pinkchristmas subiu mais de 210% e #cozychristmas mais de 170%. E as campanhas grandes de novembro trocaram efeito especial por memória e cultura local.",
+     "porque": "O Natal perfeitinho de banco de imagem morreu. O código da temporada é afeto com um pouco de gambiarra.",
+     "titulo": "Natal torto, rosa e afetivo"
+    },
+    {
+     "clientes": [
+      "totvs",
+      "itau"
+     ],
+     "fontes": [
+      {
+       "nome": "MarTech",
+       "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/"
+      },
+      {
+       "nome": "Launch Archive: Kling AI x Dolby",
+       "url": "https://launcharchive.ai/categories/ai-creative-tools/2026/december"
+      }
+     ],
+     "forca": "crescendo",
+     "imagem": {
+      "alt": "Uma mão toca um poliedro marfim sobre um pedestal azul-marinho; sua sombra se desdobra em fileiras infinitas de cópias coral, pêssego e azuis.",
+      "tipo": "conceito",
+      "titulo": "Uma mão, mil cópias",
+      "url": "/_blob/0b723fdba15fe692084b6c6940835d08.jpg"
+     },
+     "oque": "Em 3/dez, a Adobe soltou o Creative Studio AI: ele gera variações de anúncio em vários formatos e decide qual vai pra qual público. E a Kling AI levou Dolby Vision pro vídeo feito por IA.",
+     "porque": "Desdobramento virou botão. A peça-mãe, o conceito e o critério continuam com a gente, e é aí que mora o fee.",
+     "titulo": "A máquina de versões chegou"
+    }
+   ],
+   "titulo": "Edição #00"
+  }
+ },
+ "config": {
+  "site": {
+   "capasReserva": [
+    {
+     "conceito": "Coleção Além do Visível · Criação",
+     "titulo": "Dar forma ao que ainda não existe",
+     "url": "/_blob/356a60f77e530d3bde98cd88b0bda05f.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Planejamento",
+     "titulo": "Enxergar antes de avançar",
+     "url": "/_blob/fdea12abdb6460b258ac30ff1abf0b09.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · 3D",
+     "titulo": "Do plano à presença",
+     "url": "/_blob/6572b2724a0e2abfbcf83ceadac6ee42.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Atendimento",
+     "titulo": "Escutar para conectar",
+     "url": "/_blob/dd6d9d0eb27765319a3d3cedda242e65.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Produção",
+     "titulo": "A precisão que sustenta",
+     "url": "/_blob/2268bdaad464a1f4d7872073f7c52161.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Novos negócios",
+     "titulo": "Abrir novas possibilidades",
+     "url": "/_blob/9eafd055c8e9de637bcc282a8d7bc8fb.jpg"
+    }
+   ]
+  }
+ },
+ "materias": {
+  "2026-12-07-s1": {
+   "areas": {
+    "atendimento": [
+     "Quando o cliente pedir \"faz com IA que sai mais barato\", ter o caso Coca na manga.",
+     "Combinar desde o briefing onde entra IA e onde não entra, por escrito."
+    ],
+    "business": [
+     "Artesanal virou produto premium: dá pra cobrar como tal.",
+     "Posicionar a 11ag como quem sabe dosar IA e gente, não como fábrica de prompt."
+    ],
+    "criacao": [
+     "Bastidor vira peça: mão, maquete, ensaio e erro têm história pra contar.",
+     "IA no processo, de boa. IA na cara da peça com pessoa ou voz, só com muito critério."
+    ],
+    "planejamento": [
+     "\"Feito por gente\" virou atributo de marca: dá pra construir território em cima disso.",
+     "Usar os 62% do Gallup como argumento na hora de defender produção real."
+    ],
+    "producao": [
+     "Orçar a diferença entre IA e set real e mostrar o que se ganha em cada um.",
+     "Registrar o making of desde o dia 1: ele vira conteúdo."
+    ]
+   },
+   "corpo": [
+    "A Oxford escolheu \"slopaganda\" como palavra do ano: a propaganda de IA mal feita que se espalha pelas redes. O termo cresceu 1.300% em um ano e bateu \"doomerism\", \"microdrama\" e \"post-literate\". A Cambridge foi pro outro lado e escolheu \"human\". Recado dado.",
+    "A Coca-Cola, que fez o Natal de 2024 e de 2025 com IA generativa, lançou em 19 de novembro, nos EUA, o \"Enjoy Joy\": ator de verdade, filmagem tradicional, Ogilvy na liderança dentro da WPP Open X. Pelos dados da CARMA, o sentimento positivo das peças com IA tinha despencado de 23,8% pra 10,2%. Detalhe: a empresa diz que essas peças bateram as metas internas.",
+    "E o público? Segundo o Gallup, 62% dos adultos americanos acham total ou parcialmente inaceitável IA criando pessoas ou vozes em anúncio. A Coca jura que não é mudança de estratégia. Mas Apple, Levi's e Prada também estão indo pro artesanal. Coincidência não é."
+   ],
+   "edicao": "2026-12-07",
+   "fontesExtra": [
+    {
+     "nome": "The Daily Beast: Oxford escolhe \"slopaganda\"",
+     "url": "https://www.thedailybeast.com/oxford-names-bizarre-new-word-of-the-yearslopaganda"
+    }
+   ],
+   "lede": "Os dicionários encerraram 2026 falando de IA, e a maior anunciante de Natal do planeta largou o prompt e voltou pro set.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Crescimento do uso de \"slopaganda\" em um ano",
+     "valor": "1.300%"
+    },
+    {
+     "rotulo": "Adultos dos EUA que rejeitam pessoas ou vozes de IA em anúncios",
+     "valor": "62%"
+    },
+    {
+     "rotulo": "Sentimento positivo da Coca-Cola com IA, antes 23,8%",
+     "valor": "10,2%"
+    }
+   ],
+   "riscos": [
+    "\"Feito à mão\" de banco de imagem: artesanal fake é pior que IA assumida.",
+    "Produção real custa e demora mais: renegociar escopo cedo, não na véspera.",
+    "Não é movimento anti-IA. Até a Coca segue usando; o ponto é transparência."
+   ],
+   "sinal": 1
+  },
+  "2026-12-07-s2": {
+   "areas": {
+    "atendimento": [
+     "Avisar os clientes antes que eles descubram pelo alcance despencando.",
+     "Deixar claro por escrito quem rotula: agência, cliente ou a agência de mídia."
+    ],
+    "business": [
+     "Compliance de IA pode virar serviço: auditoria do feed do cliente.",
+     "Agência que não rotula vira passivo pro cliente; a que rotula vira parceira."
+    ],
+    "criacao": [
+     "Se a IA aparece, assume no estilo: ilustração e animação estão fora da regra.",
+     "Fotorrealismo com IA só quando valer o rótulo, e com o rótulo."
+    ],
+    "planejamento": [
+     "Mapear quais contas dependem de alcance orgânico: elas são as mais expostas.",
+     "Incluir \"rótulo de IA\" na matriz de risco de cada plano de conteúdo."
+    ],
+    "producao": [
+     "Checklist de entrega: toda peça orgânica com IA realista sai rotulada, sem exceção.",
+     "Guardar metadado C2PA e registrar a ferramenta usada em cada arquivo final."
+    ]
+   },
+   "corpo": [
+    "A Meta já cobrava rótulo de vídeo e áudio realistas feitos com IA. Agora a regra pegou a imagem fotorrealista. O teste é simples: se dá pra confundir com foto, vídeo ou áudio de verdade, tem que rotular. Sem rótulo, o post sai das recomendações até alguém arrumar.",
+    "E piora: quem reincide pode ver o perfil ou a Página inteira fora das recomendações. Quantas vezes é \"reincidir\"? A Meta não diz. No Facebook, o selo \"AI creator\" vira \"AI-generated Page\", pra Páginas com pessoa gerada por IA. Instagram e Edits ganham um aviso antes de publicar, mostrando se o arquivo tem sinal de IA.",
+    "Fica de fora a edição pequena com IA e o que é claramente estilizado, tipo desenho e animação. Onde termina \"pequena\"? Ninguém sabe. A própria Meta admite que a detecção erra e depende de metadado (C2PA/IPTC) que some fácil. Segundo ela, o rótulo em si não derruba alcance. Se vale pra mídia paga, ainda não está claro."
+   ],
+   "edicao": "2026-12-07",
+   "lede": "Desde 2 de dezembro, esquecer o rótulo numa imagem realista feita com IA pode tirar o post do cliente das recomendações do Instagram e do Facebook.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Início da regra no Instagram e no Facebook",
+     "valor": "02/12"
+    },
+    {
+     "rotulo": "Formatos que exigem rótulo: vídeo, áudio e, agora, imagem",
+     "valor": "3"
+    },
+    {
+     "rotulo": "Níveis de punição: o post e o perfil inteiro",
+     "valor": "2"
+    }
+   ],
+   "riscos": [
+    "A detecção erra pros dois lados: até foto real pode levar rótulo.",
+    "\"Edição pequena\" não tem limite definido: na dúvida, rotula.",
+    "Reincidência pune o perfil do cliente, não só o post."
+   ],
+   "sinal": 2
+  },
+  "2026-12-07-s3": {
+   "areas": {
+    "atendimento": [
+     "Chegar com a cor antes de o cliente chegar com ela pedindo.",
+     "Boticário e Moët primeiro: é onde a cor faz mais sentido."
+    ],
+    "business": [
+     "Primeiro semestre: quem propõe a cor primeiro ganha o job.",
+     "Pacote \"Cor do Ano\" pra eventos de verão e réveillon."
+    ],
+    "criacao": [
+     "Contra azul-marinho, a cor brilha: usar como acento, não como fundo inteiro.",
+     "Água, vidro e luz: a cor pede material, não só tinta."
+    ],
+    "planejamento": [
+     "Por trás da cor tem um discurso: vida fora das telas. Usar o discurso, não só a cor.",
+     "Mapear quais clientes conversam com verão, água e bem-estar em 2027."
+    ],
+    "producao": [
+     "Cor de tela não é cor impressa: validar sempre com o swatch físico.",
+     "Mapear fornecedores de acrílico, tecido e iluminação nesse tom antes da corrida."
+    ]
+   },
+   "corpo": [
+    "Em 1º de dezembro, a Pantone cravou o PANTONE 14-4812 Aqua Splash, um azul-esverdeado de água de piscina, como Cor do Ano 2027. Laurie Pressman, VP do Pantone Color Institute, explicou: com a IA cada vez mais no meio da vida, as pessoas se sentem alienadas, e a cor responde à vontade de conexão de verdade.",
+    "É uma virada depois de Peach Fuzz (2024), Mocha Mousse (2025) e Cloud Dancer (2026), aquele branco que ninguém defendeu. Pressman resume assim: o ano passado foi de pensar, este é de agir. A Fast Company liga a escolha a gente voltando pra tecnologia analógica, trocando app de namoro por encontro ao vivo e fazendo anúncio à mão.",
+    "É a quarta vez que a família turquesa ganha, depois de 2003, 2005 e 2010; a de 2010 foi pensada como um abraço pós-crise de 2008. De quebra, puxa a nostalgia do otimismo dos anos 2010. No digital, a própria Pantone indica usar a cor contra fundo escuro. Spoiler: nosso azul-marinho agradece."
+   ],
+   "edicao": "2026-12-07",
+   "fontesExtra": [
+    {
+     "nome": "pantonecolors.net (HEX de referência)",
+     "url": "https://pantonecolors.net/pantone-color-of-the-year/2027/"
+    }
+   ],
+   "lede": "Depois de três anos de bege, branco e pêssego, a Pantone finalmente escolheu uma cor de verdade, e a justificativa foi a vida fora das telas.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Código Pantone TCX do Aqua Splash",
+     "valor": "14-4812"
+    },
+    {
+     "rotulo": "Escolha da família turquesa desde 1999",
+     "valor": "4ª"
+    },
+    {
+     "rotulo": "Anos seguidos de neutros antes desta virada",
+     "valor": "3"
+    }
+   ],
+   "riscos": [
+    "Satura rápido: em fevereiro todo mundo vai estar usando.",
+    "O HEX é aproximação de tela, não o padrão oficial.",
+    "Cor da moda sem ideia por trás é só decoração."
+   ],
+   "sinal": 3
+  },
+  "2026-12-07-s4": {
+   "areas": {
+    "atendimento": [
+     "Ainda dá tempo de propor conteúdo rápido antes do dia 25.",
+     "Boticário e Seara são as contas onde isso encaixa sem esforço."
+    ],
+    "business": [
+     "Ativação pequena e afetiva custa menos e rende mais conversa.",
+     "Case pra puxar o planejamento de fim de ano de 2027 já em março."
+    ],
+    "criacao": [
+     "\"Imperfeição curada\": montagem à mão, objeto de casa, ritual de família.",
+     "Rosa e kitsch com direção de arte, nunca no piloto automático."
+    ],
+    "planejamento": [
+     "Memória local bate referência global: buscar o ritual brasileiro de cada marca.",
+     "Já deixar anotado pro briefing de Natal 2027: o código mudou."
+    ],
+    "producao": [
+     "Produção \"caseira\" também dá trabalho: planejar o improviso.",
+     "Objeto real e cenográfico de verdade, não render."
+    ]
+   },
+   "corpo": [
+    "O guia de fim de ano do TikTok cravou o \"Whimsy Christmas\": decoração feita em casa, noite aconchegante e árvore rosa. As hashtags explodiram: #diychristmas subiu mais de 80%, #cozychristmas mais de 170% e #pinkchristmas mais de 210%.",
+    "Nas campanhas, o mesmo movimento. A Disney+ mostra duas irmãs que recriam desde 1996 a cena do espelho de \"Esqueceram de Mim\", com ativação em Edimburgo, Londres e na Selfridges. A Coca voltou pra família à mesa. A Drinkit, nos Emirados, chamou artistas locais e usou ingrediente de marca local. A Turkish Airlines foi pro Japão com Takeshi Kitano e a história das cerejeiras.",
+    "A leitura é clara: perfeição polida virou ruído. Afeto, ritual de família e um pouco de gambiarra viraram linguagem de marca."
+   ],
+   "edicao": "2026-12-07",
+   "lede": "O Natal de 2026 nas redes é rosa, caseiro e meio torto, e as campanhas grandes trocaram efeito especial por memória.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "#pinkchristmas no TikTok",
+     "valor": "+210%"
+    },
+    {
+     "rotulo": "#cozychristmas no TikTok",
+     "valor": "+170%"
+    },
+    {
+     "rotulo": "Desde quando as irmãs da Disney+ recriam a cena",
+     "valor": "1996"
+    }
+   ],
+   "riscos": [
+    "A janela é curta: acaba no dia 25.",
+    "Kitsch sem direção de arte vira cafona.",
+    "É muito TikTok: checar se conversa com o público do cliente."
+   ],
+   "sinal": 4
+  },
+  "2026-12-07-s5": {
+   "areas": {
+    "atendimento": [
+     "O cliente vai perguntar \"por que pagar adaptação?\". Ter a resposta pronta.",
+     "TOTVS primeiro: é o discurso de tecnologia dela aplicado na própria comunicação."
+    ],
+    "business": [
+     "Fee por hora de adaptação encolhe: vender sistema, não hora.",
+     "Oportunidade de produto: \"kit de versões\" com governança de marca."
+    ],
+    "criacao": [
+     "Pensar a peça-mãe já como sistema: o que pode variar e o que é sagrado.",
+     "Escrever as regras da marca pra máquina antes que ela invente as dela."
+    ],
+    "planejamento": [
+     "Teste A/B infinito sem hipótese é ruído: chegar com a hipótese.",
+     "Definir o que medir além de clique, senão a ideia morre na primeira planilha."
+    ],
+    "producao": [
+     "Montar o fluxo IA + revisão humana pra desdobramento.",
+     "Testar as ferramentas antes de vender, não depois."
+    ]
+   },
+   "corpo": [
+    "Em 3 de dezembro, a Adobe soltou no Advertising Cloud o Creative Studio AI, em três frentes: criação, que gera variações de anúncio em vários formatos; decisão, que casa criativo com segmento de público; e inteligência, que lê o desempenho.",
+    "No mesmo dia choveu ferramenta: a COOL AI fechou com o ChatGPT Ads pra anúncio em busca conversacional, com criativo gerado conforme a pergunta; a Creatify entrou no Wix gerando vídeo com avatar e locução direto da loja; a OpenClips transforma a URL de um produto em vídeo em vários formatos. E a Kling AI levou Dolby Vision pro vídeo feito por IA.",
+    "Tradução: adaptar e desdobrar peça virou commodity automatizada. O valor da agência muda de endereço: vai pro conceito, pra peça-mãe e pro critério de quais versões fazem sentido pra marca."
+   ],
+   "edicao": "2026-12-07",
+   "lede": "A máquina de anúncio ganhou mais uma engrenagem: gerar versões, decidir qual vai pra quem e medir, tudo no mesmo lugar.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Frentes da Adobe: criação, decisão e inteligência",
+     "valor": "3"
+    },
+    {
+     "rotulo": "Lançamentos de criativo por IA num único dia, 3/dez",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Lançamento do Creative Studio AI",
+     "valor": "03/12"
+    }
+   ],
+   "riscos": [
+    "Fee de adaptação encolhe: rever o modelo de escopo agora.",
+    "Variação infinita dilui a marca.",
+    "Medir só performance mata a ideia."
+   ],
+   "sinal": 5
+  }
+ },
+ "prompts": {
+  "2026-12-07-capa": {
+   "animacao": {
+    "modelo": "Kling 4.0 via Higgsfield · 5 s · quadro inicial = a capa · exibido de trás pra frente",
+    "texto": "Locked-off static camera, no zoom, no camera movement. Keep the exact flat screenprint illustration style, grain and colors of the image. The hand slowly lifts the coral block straight up and carries it out of the frame at the top right. As the coral block rises, its long dark navy shadow on the floor smoothly shrinks back toward the block and disappears completely. The field of small ivory cubes and the navy sky stay perfectly still. Ends with an empty, calm field with no hand, no coral block and no long shadow. Smooth, slow, minimal motion. No text, no new objects."
+   },
+   "modelo": "Nano Banana 2.1 via Magnific · 2K · 3:2",
+   "texto": "ONE original conceptual editorial illustration, landscape 3:2, no text anywhere.\nVISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Sophisticated authored illustration, not photoreal CGI, not glossy 3D render, not line engraving.\nPALETTE ONLY (use 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, mist blue #D5E1F5, peach #F98E83. No yellow, green, purple, no neon.\nSCENE: Deep NAVY upper sky field over a vast MIST BLUE plain seen in planar perspective, horizon cut at a shallow 11-degree angle. Across the plain stretches an endless regular grid of hundreds of identical small IVORY cubes, perfectly repeated, receding to the horizon, flat and shadowless, slightly dissolving into grain toward the distance, as if copied. At the lower right third, one cropped anonymous ivory human HAND (simple, plausible five fingers, no jewelry, no sleeve detail) places a single CORAL block that is clearly irregular, hand-cut, with one chamfered edge, among the copies. The impossible surprise: this single coral block is the only object in the whole landscape that casts a shadow, a very long sharp NAVY shadow stretching diagonally across the grid toward the upper left. Inside that one shadow plane, an extremely subtle low-contrast micro grain texture. Focus on the right third; calm breathing space on the left 38%. Hard light, crisp edges, grain shadows.\nNO typography, letters, numbers, logos, faces, robots, computers, screens, icons, arrows, charts, lightning bolts, stars."
+  },
+  "2026-12-07-s1": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "ONE original conceptual editorial illustration, landscape 3:2, no text anywhere. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Sophisticated authored illustration, not photoreal CGI, not glossy 3D render, not line engraving. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree architectural cuts, lots of breathing room. NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: Strong color masses: a luminous blue sky field above a deep navy ground plane cut at 11 degrees. On the ground lies a huge flat ivory sheet printed with a rigid repeated pattern of identical small navy squares, perfectly flat and lifeless. A cropped ivory hand at the lower right third pulls one single coral thread across it. Wherever the coral thread passes, the flat printed sheet lifts into real sculptural relief: coral and peach ridges and folds rising with long hard navy shadows, a living landscape growing only along the human thread. Grain and halftone on every surface. Open calm luminous blue space top left."
+  },
+  "2026-12-07-s2": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "ONE original conceptual editorial illustration, landscape 3:2, no text anywhere. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Sophisticated authored illustration, not photoreal CGI, not glossy 3D render, not line engraving. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree architectural cuts, lots of breathing room. NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: A deep navy field filled with hundreds of identical blank ivory rectangular frames drifting in a wide current toward the left, all falling slowly into a vast navy shadow chasm at the bottom. Only one frame, at the right third, carries a small plain coral paper tag tied with a thin string, and it alone rises along a broad luminous blue beam of light cut at 11 degrees toward an open bright mist blue horizon. The tag is completely blank. Calm open space, hard light, long shadows."
+  },
+  "2026-12-07-s3": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2 · chip Pantone oficial aplicado depois",
+   "texto": "Pure picture, absolutely no words or letters. Conceptual surreal editorial illustration, flat screenprint color masses with fine grain and halftone, long hard shadows, risograph poster feel, palette only navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8. A small cropped ivory hand at the left tips a tiny ivory cup; from it pours a stream of luminous blue that impossibly floods an enormous stepped terraced reservoir of flat geometric planes stretching to the horizon. Everything else is only navy and ivory; color returns only where the blue water spreads across the terraces, under a coral sky band cut at 11 degrees. Scale paradox: a cup that fills a landscape. Open calm space on the right."
+  },
+  "2026-12-07-s4": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. Conceptual surreal editorial illustration, flat screenprint color masses with fine grain and halftone, long hard shadows, risograph poster feel, palette only navy #002160, coral #F8485E, ivory #FDFAE7, peach #F98E83, rose #F8C7C3, light blue #8EAFE8. On a calm peach floor under a navy field, a tall crooked tower of slightly misaligned coral, rose and ivory plain boxes stands firmly, each box tilted at a different angle, imperfect and handmade. The impossible surprise: its long shadow cast on a light blue wall behind is a perfectly symmetrical crisp ideal fir-tree silhouette in navy, as if the imperfect stack secretly contains the perfect tradition. No ribbons, no ornaments, no stars. Focus right third, open space left."
+  },
+  "2026-12-07-s5": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. Conceptual surreal editorial illustration, flat screenprint color masses with fine grain and halftone, long hard shadows, risograph poster feel, palette only navy #002160, coral #F8485E, ivory #FDFAE7, peach #F98E83, luminous blue #2D5BDF, mist blue #D5E1F5. In the left foreground one solid ivory asymmetric polyhedron sculpture stands on a navy plinth, touched by a single cropped ivory hand, under hard light. The impossible surprise: its long shadow does not fall as one shape but fans out across a vast mist blue plain into dozens of slightly different copies of the same polyhedron in coral, peach and luminous blue, multiplying in neat rows toward the far horizon like an endless production line. Only the original is touched by a hand. Ground planes cut at 11 degrees. Breathing space top right."
+  }
+ }
+}

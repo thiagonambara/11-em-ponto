@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11 em Ponto</title>
+<link rel="preload" href="fonts/trivane-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/vendsans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: editorial da 11ag, mesmo registro da coleção Além do Visível: calmo, preciso, com uma pergunta em aberto.
+   IDEA: um caderno de cultura semanal: capa ilustrada, sinais como matérias, oportunidades como pauta.
+   PICTURE: a ilustração conceitual da edição, 3:2, grande, com legenda de conceito.
+   COLOUR and TYPE: off-white Código #FDFAE7, azul Horizonte #002160 como tinta, coral #FF4556 só em display e filetes. Trivane (≤15 caracteres), Vend Sans, Montserrat.
+   LAYOUT: mobile first; uma coluna com muito respiro, abrindo em grade editorial acima de 760px. Filetes de 1px, cantos retos. */
+@font-face{font-family:Trivane;src:url(fonts/trivane-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Trivane;src:url(fonts/trivane-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Vend Sans";src:url(fonts/vendsans-var.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root,:root[data-theme]{color-scheme:light;--bg:#FDFAE7;--ink:#002160;--soft:#F5F2DD;--line:rgba(0,33,96,.14);--mute:rgba(0,33,96,.68);--coral:#FF4556;--pad:max(5vw,20px)}
+html,body{background-color:#FDFAE7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:600}
+h2,h3{font-family:"Vend Sans","Inter Tight",sans-serif}
+h2{font-size:clamp(34px,6vw,60px);line-height:1.05;letter-spacing:-.04em}
+h3{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.03em}
+em{font-style:normal;color:var(--coral)}
+.k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:72px 0;border-top:1px solid var(--line)}
+a{color:inherit;text-underline-offset:4px}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--coral);outline-offset:4px}
+@media(min-width:760px){.sec{padding:112px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="i-faisca" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18V8l13-2v11M42 30v10l-13 2V31" /><path d="M96.53,88.03c0-.11.02-.33.05-.62.29-2.49-1.81-4.61-4.3-4.33-.02,0-.05,0-.07,0q-20.36,3.76-46.34,8.93c-1.46.29-4.06.59-4.68-2.51-.1-.27-.1-23.54-.09-23.84,0-39.24-.13-42.57-.18-65.66-8.14.64-16.03,2.19-23.57,4.55-.83,5.94-1.43,10.14-1.44,10.21C11.79,44.56.47,131.39.43,131.77c-.33,2.66-1.99,6.31,4.65,5.98.36-.02,13.17-.11,30.99,0,2.01.01,3.76-.33,3.76,1.99,0,0,.4,46.74.39,75.19,3.08.26,6.19.41,9.34.41,10.15,0,19.97-1.4,29.28-4.02,6.94-49.01,10.75-74.77,17.7-123.29Z" transform="translate(20 16) scale(0.07)" fill="#F8485E" stroke="none"/><path d="M7 27l7-1M34 22l7-1" /></g></symbol><symbol id="i-encontro" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10L7 13v25l13-3M28 38l13-3V10l-13 3" /><g stroke="#F8485E"><path d="M18 25l12-2" /></g></g></symbol><symbol id="i-criatividade" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 32L18 10l10 19zM26 36l14-3V14l-9 2" /><g stroke="#F8485E"><circle cx="31" cy="8" r="2.5" fill="#F8485E" stroke="none"/></g></g></symbol><symbol id="i-transformacao" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11l14-3v14L6 25zM28 26l14-3v15l-14 3zM25 10h9v9M23 38h-9v-9" /><path d="M96.53,88.03c0-.11.02-.33.05-.62.29-2.49-1.81-4.61-4.3-4.33-.02,0-.05,0-.07,0q-20.36,3.76-46.34,8.93c-1.46.29-4.06.59-4.68-2.51-.1-.27-.1-23.54-.09-23.84,0-39.24-.13-42.57-.18-65.66-8.14.64-16.03,2.19-23.57,4.55-.83,5.94-1.43,10.14-1.44,10.21C11.79,44.56.47,131.39.43,131.77c-.33,2.66-1.99,6.31,4.65,5.98.36-.02,13.17-.11,30.99,0,2.01.01,3.76-.33,3.76,1.99,0,0,.4,46.74.39,75.19,3.08.26,6.19.41,9.34.41,10.15,0,19.97-1.4,29.28-4.02,6.94-49.01,10.75-74.77,17.7-123.29Z" transform="translate(22 18) scale(0.045)" fill="#F8485E" stroke="none"/></g></symbol><symbol id="i-estrategia" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 40V13l33-6v28l-8 2M8 32l11-2v-9l17-3M29 14l7 4-5 7" /><g stroke="#F8485E"><circle cx="10" cy="37" r="2.2" fill="#F8485E" stroke="none"/></g></g></symbol><symbol id="i-pesquisa" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M30 30l10 9M34 18a13 13 0 1 1-26 0a13 13 0 0 1 26 0M13 19l5-1v-5l8-2" /><g stroke="#F8485E"><path d="M26 6l6-1" /></g></g></symbol><symbol id="i-escuta" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M30 11c-11-6-22 5-16 15l5 5v5c0 7 10 8 12 1M27 18c-6-3-11 3-7 8l4 4M35 16l5-1M35 25l7-1" /><g stroke="#F8485E"><path d="M6 13l5-1" /></g></g></symbol><symbol id="i-planejamento" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11l32-6v34L8 44zM8 21l32-6M16 7v9M32 4v9M15 29l5-1M27 27l6-1M15 37l5-1" /><g stroke="#F8485E"><path d="M28 35l2 2 6-7" /></g></g></symbol><symbol id="i-direcao" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 39l5-28 27-5-5 28zM20 28l3-10 8-2-3 10z" /><g stroke="#F8485E"><circle cx="24" cy="23" r="1.6" fill="#F8485E" stroke="none"/></g></g></symbol><symbol id="i-identidade" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l13-3v27L7 40zM27 10l14-3v14l-14 3zM27 31l14-3v10l-14 3z" /><g stroke="#F8485E"><path d="M11 20l5-1M31 15l6-1M31 35l6-1" /></g></g></symbol><symbol id="i-conteudo" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11l24-5v31L8 42zM32 15l8-2v25l-8 2M14 19l12-2M14 26l8-1M14 33l11-2" /><g stroke="#F8485E"><path d="M21 11v6" /></g></g></symbol><symbol id="i-digital" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11l34-6v29L7 40zM7 20l34-6M21 37v6M15 44l16-3M13 14h.1M18 13h.1" /><g stroke="#F8485E"><path d="M25 23l-5 7 11-2" /></g></g></symbol><symbol id="i-movimento" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l8-1M4 23l10-2M6 31l8-2M19 11l20 10-20 15z" /><g stroke="#F8485E"><path d="M36 9l6-1M35 37l6-1" /></g></g></symbol><symbol id="i-colaboracao" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="11" r="4" /><circle cx="36" cy="11" r="4" /><path d="M6 38V25l9-2 6 6M42 38V25l-9-2-6 6M18 33l12-2" /><g stroke="#F8485E"><path d="M24 16v6" /></g></g></symbol><symbol id="i-rede" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="14" r="3" /><circle cx="39" cy="8" r="3" /><circle cx="12" cy="39" r="3" /><circle cx="40" cy="35" r="3" /><path d="M11 14l25-5M10 17l2 19M15 39l22-4M39 11l1 21" /><g stroke="#F8485E"><path d="M16 29l15-13M20 17l11 11" /></g></g></symbol><symbol id="i-cuidado" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 27v9l15 6 17-10V22M8 30l12 5 8-4M40 27l-12 7M15 14c-1-8 9-9 10-3 4-7 14-3 10 4l-11 11z" /><g stroke="#F8485E"><path d="M7 17l5-1" /></g></g></symbol><symbol id="i-producao" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17l14-3v10l-7 1v13l-7 2zM28 12l14-3v26l-14 3V27l7-1V13M18 34l12-2" /><g stroke="#F8485E"><path d="M20 8l8-1" /></g></g></symbol><symbol id="i-experiencia" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42V12l32-6v30l-7 2M16 40V20l16-3v21M16 28l16-3" /><g stroke="#F8485E"><path d="M96.53,88.03c0-.11.02-.33.05-.62.29-2.49-1.81-4.61-4.3-4.33-.02,0-.05,0-.07,0q-20.36,3.76-46.34,8.93c-1.46.29-4.06.59-4.68-2.51-.1-.27-.1-23.54-.09-23.84,0-39.24-.13-42.57-.18-65.66-8.14.64-16.03,2.19-23.57,4.55-.83,5.94-1.43,10.14-1.44,10.21C11.79,44.56.47,131.39.43,131.77c-.33,2.66-1.99,6.31,4.65,5.98.36-.02,13.17-.11,30.99,0,2.01.01,3.76-.33,3.76,1.99,0,0,.4,46.74.39,75.19,3.08.26,6.19.41,9.34.41,10.15,0,19.97-1.4,29.28-4.02,6.94-49.01,10.75-74.77,17.7-123.29Z" transform="translate(23 23) scale(0.045)" fill="#F8485E" stroke="none"/></g></g></symbol><symbol id="i-evento" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 38l38-7M8 36V16l32-6v22M6 16l36-7M17 20v11M31 17v11" /><g stroke="#F8485E"><path d="M20 27l7-1" /></g></g></symbol><symbol id="i-impacto" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 3M5 27l7-2M13 40l4-6M36 8l-4 6M43 23l-8 2M37 38l-5-5" /><g stroke="#F8485E"><circle cx="24" cy="24" r="8" /></g><path d="M20 25l8-2" /></g></symbol><symbol id="i-expansao" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V9l12-2M30 6l12-2v12M42 28v12l-12 3M18 44l-12 2V34M15 17l-7-6M32 15l8-9M32 32l8 7M17 33l-8 10" /><g stroke="#F8485E"><circle cx="24" cy="25" r="3" /></g></g></symbol><symbol id="i-memoria" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17l27-5v29L8 46zM13 12V7l27-5v30M14 24l15-3M14 32l9-2M14 39l12-2" /><g stroke="#F8485E"><path d="M27 15v9l-4-2-3 3v-9" /></g></g></symbol><symbol id="i-excelencia" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13l30-6v30L8 43zM14 25l7 6 13-16" /><g stroke="#F8485E"><path d="M16 9l9-2" /></g></g></symbol><symbol id="i-prazo" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M38 22a15 15 0 1 1-9-13M23 14v12l9-2M34 4v9l9-2" /><g stroke="#F8485E"><path d="M6 7l8-2" /></g></g></symbol></svg>
+
+<style>
+.ico{width:32px;height:32px;flex:none;color:var(--ink)}
+.ico.s{width:24px;height:24px}
+.kh{display:flex;align-items:center;gap:10px}
+.ai{position:absolute;left:8px;bottom:8px;z-index:2;display:flex;align-items:center;gap:6px;max-width:calc(100% - 16px);padding:3px 7px;border-radius:9999px;background:rgba(0,19,62,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:rgba(253,250,231,.92);font-size:9px;line-height:1.4;font-weight:500;letter-spacing:.02em}
+.ai span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ai i{font-style:normal}.ai .lg{display:none}
+.ai button{all:unset;cursor:pointer;flex:none;color:inherit;text-decoration:underline;text-underline-offset:2px;opacity:.85;padding:2px 0}
+.ai button:hover{opacity:1}
+.ai button:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+.ai button::after{content:" ↗"}
+.thai{position:absolute;left:6px;bottom:6px;padding:1px 6px;border-radius:9999px;background:rgba(0,19,62,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:rgba(253,250,231,.92);font-size:9px;font-weight:500;letter-spacing:.04em}
+@media(min-width:760px){.ai{left:12px;bottom:12px;font-size:10px}.ai .lg{display:inline}}
+#pm{position:fixed;inset:0;z-index:1000;background:rgba(0,19,62,.72);display:none;align-items:flex-end;justify-content:center;padding:0}
+#pm.on{display:flex}
+body.pmo .tb,body.pmo .bar{position:static}
+body.pmo{overflow:hidden}
+#pm .box{background:var(--bg);color:var(--ink);width:min(760px,100%);max-height:86vh;overflow:auto;padding:28px var(--pad) 32px}
+#pm h3{font-size:24px;margin:10px 0 6px}
+#pm pre{white-space:pre-wrap;font:13px/1.6 ui-monospace,Menlo,monospace;background:var(--soft);padding:16px;margin:16px 0;border:1px solid var(--line)}
+#pm .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#pm .x{all:unset;cursor:pointer;min-height:44px;padding:0 4px;font-weight:700;margin-left:auto}
+@media(min-width:760px){#pm{align-items:center;padding:24px}}
+</style>
+<style>
+.bar{position:sticky;top:0;z-index:6;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px var(--pad);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo{display:block;height:32px;width:auto;color:var(--coral);flex:none}
+.slogan{font-size:11px;line-height:1.35;font-weight:600;letter-spacing:.02em;padding-left:14px;border-left:1px solid var(--line);color:var(--mute)}
+.bar .k{opacity:.8;text-align:right}
+@media(min-width:760px){.logo{height:44px}.slogan{font-size:13px}}
+.bk{display:flex;align-items:center;gap:18px;flex:none}.tojump{border:0;background:none;padding:10px 0;font:inherit;font-size:13px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:4px;cursor:pointer}body.reading .tojump{display:none}
+@media(max-width:599px){#barK{display:none}}
+@media(max-width:599px){.slogan{transition:opacity .2s}body.scr .slogan{display:none}body.scr .bar{padding-block:12px}}@media(max-width:330px){.slogan{display:none}}
+</style>
+<header class="bar">
+  <a class="brand" href="#" aria-label="11 em Ponto, início"><svg class="logo" viewBox="0 0 384.21 127.47" role="img" aria-label="11 em ponto"><g fill="currentColor">
+    <g>
+      <g>
+        <g id="uuid-8ca3fa21-ce8e-4163-bd18-662a716019f9" data-name="Layer 1-2">
+          <g>
+            <path d="M75.83,117.77c3.78-26.8,5.57-38.83,9.07-63.27,0-.05,0-.15.03-.29.13-1.16-.84-2.14-2-2.01h-.03c-6.31,1.17-13.49,2.55-21.55,4.15-.68.14-1.89.28-2.18-1.17-.05-.12-.05-10.94-.04-11.09,0-22.82-.09-19.53-.09-40.76h0c.03-.89.77-1.61,1.66-1.61,18.41.01,36.88.05,55.97.05.78-.11,1.59.54,1.59,1.34.09,41.45.49,60.42-.08,114.68,0,.7-.56,1.17-1.34,1.17-23.97,0-23.95.1-39.56.1-.79,0-1.42-.6-1.44-1.3h-.01Z"/>
+            <path d="M42.37,77.62c-3.09.16-2.31-1.54-2.16-2.78.02-.18,5.28-40.56,7.21-54.42,0-.07,1.37-9.61,2.26-16.47.24-1.8-.65-2.25-1.78-2.25-14.08,0-23.78.02-38.51.02-.6.15-1.02.7-1.09,1.3C5.84,24.9,1.55,54.14.01,65.79c-.13,1,.77,1.84,1.76,1.63,9.43-1.96,10.1-1.97,16.19-3.2,3.09-.7,3.38-.81,3.71-.81,2.89,0,1.87,3.57,1.86,3.7-2.89,24.4-3.09,22.65-6.81,49.62-.1.69.58,2.12,1.35,2.12,15.21-.03,23.72-.1,37.82-.1,2.53,0,2.81-1.14,2.81-2.52.04-12.7-.18-37.69-.18-37.69,0-1.08-.81-.92-1.75-.92-8.29-.05-14.24,0-14.41,0h0Z"/>
+          </g>
+        </g>
+        <g>
+          <path d="M149.61,31.53c.91,2.38,2.8,4.21,5.69,5.48,2.89,1.28,6.46,1.91,10.71,1.91,6.34,0,12.15-1.62,17.42-4.84v15.3c-3.23,1.13-6.25,1.94-9.05,2.42-2.8.48-5.82.72-9.05.72-3.85,0-7.35-.59-10.5-1.78-3.14-1.19-5.84-2.86-8.07-5.01-2.24-2.15-3.97-4.76-5.18-7.82-1.22-3.06-1.83-6.49-1.83-10.28s.58-7.45,1.74-10.62c1.16-3.17,2.8-5.89,4.93-8.16,2.12-2.26,4.69-4.02,7.69-5.27,3-1.25,6.34-1.87,10.03-1.87,4.36,0,8.19.72,11.47,2.17,3.28,1.45,5.93,3.47,7.95,6.08,2.01,2.61,3.31,5.75,3.91,9.43.59,3.68.41,7.73-.55,12.15h-37.31ZM175.79,24.73c0-2.32-1.19-4.19-3.57-5.61-2.38-1.42-5.55-2.12-9.52-2.12-3.34,0-6.2.71-8.58,2.12-2.38,1.42-3.88,3.29-4.5,5.61h26.18Z"/>
+          <path d="M192.96,2.88h7.65v9.01c1.81-3.17,4.33-5.67,7.56-7.48,3.23-1.81,6.83-2.72,10.79-2.72,4.25,0,7.9,1.15,10.96,3.44s5.24,5.45,6.54,9.48c1.59-3.91,4.13-7.04,7.65-9.39,3.51-2.35,7.54-3.53,12.07-3.53,2.83,0,5.4.53,7.69,1.57,2.29,1.05,4.28,2.51,5.95,4.38,1.67,1.87,2.96,4.14,3.87,6.8s1.36,5.61,1.36,8.84v28.05h-7.65v-16.49c0-2.44-.35-4.64-1.06-6.63-.71-1.98-1.71-3.68-3.02-5.1-1.3-1.42-2.88-2.51-4.72-3.27-1.84-.77-3.9-1.15-6.16-1.15s-4.21.38-5.99,1.15c-1.79.76-3.32,1.86-4.59,3.27-1.28,1.42-2.27,3.12-2.97,5.1-.71,1.98-1.06,4.19-1.06,6.63v16.49h-7.65v-16.49c0-2.44-.35-4.64-1.06-6.63-.71-1.98-1.71-3.68-3.02-5.1-1.3-1.42-2.88-2.51-4.72-3.27-1.84-.77-3.9-1.15-6.16-1.15s-4.21.38-5.99,1.15c-1.78.76-3.31,1.86-4.59,3.27s-2.27,3.12-2.97,5.1c-.71,1.98-1.06,4.19-1.06,6.63v16.49h-7.65V2.88Z"/>
+        </g>
+        <g>
+          <path d="M149.37,127.47h-7.65v-61.19h7.65v3.4c1.98-1.47,4.24-2.61,6.76-3.4,2.52-.79,5.28-1.19,8.28-1.19,3.68,0,7.03.61,10.03,1.83,3,1.22,5.57,2.93,7.69,5.14,2.12,2.21,3.77,4.87,4.93,7.99,1.16,3.12,1.74,6.6,1.74,10.45s-.58,7.27-1.74,10.41c-1.16,3.14-2.82,5.82-4.97,8.03-2.15,2.21-4.72,3.92-7.69,5.14-2.97,1.22-6.3,1.83-9.99,1.83-2.95,0-5.69-.41-8.24-1.23s-4.82-1.97-6.8-3.44v16.23ZM164.41,82.09c-4.48,0-8.1.77-10.88,2.29-2.78,1.53-4.16,3.57-4.16,6.12s1.37,4.59,4.12,6.12c2.75,1.53,6.39,2.29,10.92,2.29s8.25-.76,10.96-2.29c2.72-1.53,4.08-3.57,4.08-6.12s-1.38-4.59-4.12-6.12c-2.75-1.53-6.39-2.29-10.92-2.29Z"/>
+          <path d="M242.69,90.5c0,3.85-.58,7.34-1.74,10.45-1.16,3.12-2.8,5.78-4.93,7.99-2.12,2.21-4.69,3.92-7.69,5.14-3,1.22-6.35,1.83-10.03,1.83s-7.03-.61-10.03-1.83c-3-1.22-5.57-2.93-7.69-5.14-2.12-2.21-3.77-4.87-4.93-7.99-1.16-3.12-1.74-6.6-1.74-10.45s.58-7.34,1.74-10.45c1.16-3.12,2.82-5.78,4.97-7.99,2.15-2.21,4.73-3.92,7.74-5.14,3-1.22,6.32-1.83,9.94-1.83s7.01.61,9.99,1.83c2.97,1.22,5.54,2.95,7.69,5.18,2.15,2.24,3.81,4.92,4.97,8.03,1.16,3.12,1.74,6.57,1.74,10.37ZM218.3,98.91c4.48,0,8.1-.76,10.88-2.29,2.78-1.53,4.16-3.57,4.16-6.12s-1.37-4.59-4.12-6.12c-2.75-1.53-6.39-2.29-10.92-2.29s-8.24.77-10.96,2.29c-2.72,1.53-4.08,3.57-4.08,6.12s1.37,4.59,4.12,6.12c2.75,1.53,6.39,2.29,10.92,2.29Z"/>
+          <path d="M247.79,66.28h7.65v9.01c1.81-3.17,4.33-5.66,7.56-7.48,3.23-1.81,6.83-2.72,10.79-2.72,2.83,0,5.4.53,7.69,1.57,2.29,1.05,4.28,2.51,5.95,4.38,1.67,1.87,2.96,4.14,3.87,6.8.91,2.67,1.36,5.61,1.36,8.84v28.04h-7.65v-16.49c0-2.44-.35-4.65-1.06-6.63-.71-1.98-1.72-3.68-3.02-5.1s-2.88-2.51-4.72-3.27c-1.84-.77-3.89-1.15-6.16-1.15s-4.21.38-5.99,1.15-3.32,1.86-4.59,3.27-2.27,3.12-2.97,5.1c-.71,1.98-1.06,4.19-1.06,6.63v16.49h-7.65v-48.44Z"/>
+          <path d="M320.7,66.28v17h-7.65v2.55c0,6.23,3.12,9.35,9.35,9.35h5.27v19.55h-4.42c-11.9,0-17.85-5.95-17.85-17.85v-13.6h-7.65v-17h7.65v-12.75h7.65v12.75h7.65Z"/>
+          <path d="M381.56,90.5c0,3.85-.58,7.34-1.74,10.45-1.16,3.12-2.8,5.78-4.93,7.99-2.13,2.21-4.69,3.92-7.69,5.14-3,1.22-6.35,1.83-10.03,1.83s-7.03-.61-10.03-1.83c-3-1.22-5.57-2.93-7.69-5.14-2.12-2.21-3.77-4.87-4.93-7.99-1.16-3.12-1.74-6.6-1.74-10.45s.58-7.34,1.74-10.45,2.82-5.78,4.97-7.99c2.15-2.21,4.73-3.92,7.73-5.14,3-1.22,6.32-1.83,9.94-1.83s7.01.61,9.99,1.83c2.97,1.22,5.54,2.95,7.69,5.18,2.15,2.24,3.81,4.92,4.97,8.03,1.16,3.12,1.74,6.57,1.74,10.37ZM357.16,98.91c4.48,0,8.1-.76,10.88-2.29,2.78-1.53,4.17-3.57,4.17-6.12s-1.38-4.59-4.12-6.12c-2.75-1.53-6.39-2.29-10.92-2.29s-8.24.77-10.96,2.29c-2.72,1.53-4.08,3.57-4.08,6.12s1.37,4.59,4.12,6.12c2.75,1.53,6.39,2.29,10.92,2.29Z"/>
+        </g>
+      </g>
+      <circle cx="358.55" cy="25.66" r="25.66"/>
+    </g>
+  </g></svg><span class="slogan">O radar semanal de cultura,<br>tendências e oportunidades da 11ag.</span></a>
+  <span class="bk"><span class="k" id="barK">11 em Ponto</span><button class="tojump" type="button" id="toArq">Arquivo ↓</button></span>
+</header>
+
+<style>
+.hero{padding:0 0 64px}
+.fig{margin:0 calc(-1*var(--pad))}
+.fig .frame{aspect-ratio:3/2;background:var(--soft);overflow:hidden}
+.fig img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity 1.1s cubic-bezier(.16,1,.3,1)}
+.fig img.on{opacity:1}
+#cvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}#cvid.on{opacity:1}
+.fig figcaption{padding:10px var(--pad) 0;font-size:11px;line-height:1.5;color:var(--mute)}
+.fig figcaption b{font-weight:600;color:var(--ink)}
+.htx{display:grid;gap:8px;margin-top:40px}
+.title{font-family:Trivane,Anton,sans-serif;font-weight:400;font-size:clamp(64px,16vw,128px);line-height:.95;letter-spacing:-.04em;margin:20px 0 0}
+.lede{font-family:"Vend Sans",sans-serif;font-weight:500;font-size:clamp(22px,2.6vw,30px);line-height:1.3;letter-spacing:-.02em;margin:16px 0 0;max-width:26ch}
+.per{margin:20px 0 0;color:var(--mute)}
+.cta{display:inline-flex;align-items:center;min-height:48px;background:var(--ink);color:var(--bg);padding:0 22px;font-weight:700;text-decoration:none;margin-top:28px}
+@media(min-width:760px){.hero{padding:32px 0 112px}.fig{margin:0}.fig .frame{aspect-ratio:auto;height:min(72vh,720px)}.fig figcaption{padding:12px 0 0}}
+@media(min-width:960px){.htx{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end;margin-top:64px}.title{font-size:clamp(64px,7vw,112px)}.lede{margin-top:0}}
+</style>
+<section class="hero ed"><div class="wrap">
+  <figure class="fig"><div class="frame" style="position:relative"><span id="caiTag"></span><img id="cimg" alt=""><video id="cvid" muted loop playsinline preload="auto" aria-hidden="true"></video></div><figcaption id="capt"></figcaption></figure>
+  <div class="htx">
+    <div><span class="k" id="heroK">11ag / 11 em Ponto</span><h1 class="title">11 em <em>ponto.</em></h1></div>
+    <div><p class="lede" id="lede">Os sinais da semana e o que eles viram de oportunidade para os nossos clientes.</p><p class="per" id="per">Carregando a edição…</p><a class="cta" href="#sinais">Ler os cinco sinais ↓</a></div>
+  </div>
+</div></section>
+
+<style>
+.tb{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line)}
+.tb .wrap{display:flex;gap:12px;align-items:center;padding-block:12px}
+.tb select{flex:none;min-height:44px;border:1px solid var(--ink);background:var(--bg);padding:0 12px;font-size:14px;font-weight:600;max-width:42vw}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.chip{flex:none;min-height:44px;border:1px solid var(--ink);background:transparent;padding:0 14px;font-size:13px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(min-width:760px){.chips{mask-image:none}}
+</style>
+<nav class="tb" hidden aria-label="Edição e cliente"><div class="wrap">
+  <select id="ed" aria-label="Escolher edição"><option>Edição</option></select>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar por cliente"></div>
+</div></nav>
+
+<style>
+.intro p{font-size:18px;max-width:60ch;margin:20px 0 0}
+.sig{display:grid;gap:20px;padding:48px 0;border-top:1px solid var(--line)}
+.sig:first-of-type{margin-top:48px}
+.sig h3{margin-top:12px}
+.sig .ill{margin:0 0 20px;aspect-ratio:3/2;background:var(--soft);overflow:hidden}
+.sig .ill img{width:100%;height:100%;object-fit:cover;display:block}
+.sig .il{display:block;margin-top:8px;font-size:13px;color:var(--mute)}
+.sig .sw,.sig .ref{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:24px;text-decoration:none}
+.sig .sw b,.sig .ref b{font-family:Trivane,Anton,sans-serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:.95;letter-spacing:-.04em}
+.sig .ref{background:var(--ink);color:var(--bg)}
+.sig .ill{position:relative}
+.sig .ill .selo{position:absolute;right:4%;bottom:6%;width:clamp(54px,13%,96px);height:auto;object-fit:contain;z-index:1;box-shadow:0 12px 32px rgba(0,19,62,.28)}
+.sig .selo.chip{display:flex;flex-direction:column;background:#fff;aspect-ratio:2/3}
+.sig .selo.chip i{flex:1}
+.sig .selo.chip span{padding:5px 6px 7px;font-size:7px;line-height:1.25;color:#1a1914}
+.sig .selo.chip b{display:block;font-size:8px}
+.sig .ill+.il{margin:-12px 0 16px}
+.sig p{margin:0}
+.why{border-left:5px solid var(--coral);padding:2px 0 2px 20px;font-size:18px;line-height:1.55}
+.why .k{display:block;margin-bottom:6px;color:var(--mute)}
+.src{list-style:none;margin:0;padding:0;font-size:14px;display:grid;gap:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.tag{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border:1px solid var(--line)}
+.sig.dim{opacity:.28}
+.sig{transition:opacity .3s}
+@media(min-width:960px){.sig{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;padding:64px 0}.sig .b{display:grid;gap:24px;align-content:start}}
+@media(max-width:959px){.sig .b{display:grid;gap:20px}}
+</style>
+<section class="sec ed" id="sinais"><div class="wrap">
+  <div class="intro"><span class="k kh"><svg class="ico" aria-hidden="true"><use href="#i-pesquisa"/></svg>Sinais da semana</span><h2 style="margin-top:16px">Cinco sinais. <em>Uma semana.</em></h2><p>O que pegou nos últimos 7 dias, sem o ruído. Cada sinal com fonte, força e pra qual cliente serve.</p></div>
+  <div id="sigs"></div>
+</div></section>
+
+<style>
+.rimg{margin:0 0 6px;aspect-ratio:3/2;overflow:hidden;background:var(--soft)}
+.rimg img{width:100%;height:100%;object-fit:cover;display:block}
+.rref{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:18px;background:var(--ink);color:var(--bg);text-decoration:none}
+.rref b{font-family:"Vend Sans",sans-serif;font-size:22px;font-weight:600}
+.rcr{display:block;font-size:11px;color:var(--mute);margin-bottom:16px}
+.rules{display:grid;gap:40px;margin-top:48px}
+.rule{border-top:3px solid var(--ink);padding-top:20px}
+.rule.alert{border-top-color:var(--coral)}
+.rule strong{display:block;font-family:"Vend Sans",sans-serif;font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.25;margin:10px 0 12px}
+.rule p{margin:0 0 14px;font-size:15px}
+@media(min-width:900px){.rules{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
+</style>
+<section class="sec ed"><div class="wrap">
+  <span class="k kh"><svg class="ico" aria-hidden="true"><use href="#i-direcao"/></svg>Radar</span><h2 style="margin-top:16px">De olho, <em>saturado</em> e na rua.</h2>
+  <div class="rules" id="rules"></div>
+</div></section>
+
+<style>
+.opps{margin-top:48px;border-top:1px solid var(--ink)}
+.opp{display:grid;gap:10px;padding:28px 0;border-bottom:1px solid var(--line)}
+.opp .c{font-family:"Vend Sans",sans-serif;font-size:24px;font-weight:600;letter-spacing:-.02em}
+.opp .s{color:var(--mute)}
+.opp p{margin:0;font-size:17px}
+@media(min-width:900px){.opp{grid-template-columns:200px minmax(0,1fr) minmax(0,1.6fr);gap:40px;align-items:baseline}}
+</style>
+<section class="sec ed" style="background:var(--soft)"><div class="wrap">
+  <span class="k kh"><svg class="ico" aria-hidden="true"><use href="#i-impacto"/></svg>Pauta da semana</span><h2 style="margin-top:16px">Oportunidades <em>por cliente.</em></h2>
+  <p style="font-size:18px;max-width:60ch;margin:20px 0 0">O que levar pra próxima reunião de cada conta.</p>
+  <div class="opps" id="opps"></div>
+</div></section>
+
+<style>
+.dist{display:grid;gap:40px;margin-top:48px}
+.dist pre{white-space:pre-wrap;font:14px/1.6 Montserrat,sans-serif;max-height:280px;overflow:auto;margin:16px 0 0;padding:20px;border:1px solid var(--line);background:var(--bg)}
+.dist .cta{margin-top:16px;border:0}
+.ok{margin-left:12px;font-size:14px}
+@media(min-width:900px){.dist{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
+</style>
+<section class="sec" hidden aria-hidden="true"><div class="wrap">
+  <span class="k kh"><svg class="ico" aria-hidden="true"><use href="#i-rede"/></svg>Distribuição</span><h2 style="margin-top:16px">Para espalhar.</h2>
+  <div class="dist">
+    <div class="rule"><span class="k kh"><svg class="ico s" aria-hidden="true"><use href="#i-colaboracao"/></svg>Slack ou WhatsApp</span><pre id="post"></pre><button class="cta" data-copy="post">Copiar post</button><span class="ok" id="post-ok" aria-live="polite"></span></div>
+    <div class="rule"><span class="k kh"><svg class="ico s" aria-hidden="true"><use href="#i-conteudo"/></svg>E-mail para a agência</span><pre id="mail"></pre><button class="cta" data-copy="mail">Copiar e-mail</button><span class="ok" id="mail-ok" aria-live="polite"></span></div>
+  </div>
+</div></section>
+
+<style>
+.arch{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:32px}
+.arch button{all:unset;cursor:pointer;display:grid;gap:12px;width:100%}
+.arch button:focus-visible{outline:2px solid var(--coral);outline-offset:4px}
+.arch .th{aspect-ratio:3/2;background:var(--soft);overflow:hidden}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.arch button:hover img{transform:scale(1.03)}
+.arch .t{font-family:"Vend Sans",sans-serif;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.3}
+.arch .cur{color:var(--coral)}
+@media(min-width:640px){.arch{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.arch{grid-template-columns:repeat(3,minmax(0,1fr))}}
+footer{border-top:1px solid var(--line);padding:28px var(--pad);font-size:12px;display:grid;gap:12px}
+@media(min-width:760px){footer{display:flex;justify-content:space-between}}
+</style>
+<section class="sec ed" id="arquivo"><div class="wrap">
+  <span class="k kh"><svg class="ico" aria-hidden="true"><use href="#i-memoria"/></svg>Arquivo</span><h2 style="margin-top:16px">Todas as edições.</h2>
+  <ul class="arch" id="arch"></ul>
+</div></section>
+<style>
+body.reading .ed{display:none}
+#mat{display:none;padding:24px 0 96px}
+body.reading #mat{display:block}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mwrap{max-width:880px;margin:0 auto;padding:0 var(--pad)}
+.mhero .ill{position:relative;margin:16px calc(-1*var(--pad)) 0;aspect-ratio:3/2;background:var(--soft);overflow:hidden}
+.mhero .ill img{width:100%;height:100%;object-fit:cover;display:block}
+.mhero .ill .selo{position:absolute;right:4%;bottom:6%;width:clamp(54px,13%,96px);height:auto;box-shadow:0 12px 32px rgba(0,19,62,.28)}
+.mhero .il{display:block;font-size:11px;color:var(--mute);margin-top:10px}
+#mat h1{font-family:"Vend Sans",sans-serif;font-weight:600;font-size:clamp(34px,6vw,60px);line-height:1.05;letter-spacing:-.04em;margin:28px 0 0}
+.mlede{font-family:"Vend Sans",sans-serif;font-weight:500;font-size:clamp(20px,2.4vw,26px);line-height:1.35;letter-spacing:-.02em;margin:20px 0 0}
+.nums{display:grid;gap:24px;margin:48px 0}
+.num{border-top:3px solid var(--ink);padding-top:14px}
+.num b{display:block;font-family:Trivane,Anton,sans-serif;font-weight:400;font-size:clamp(40px,6vw,60px);line-height:1;letter-spacing:-.04em;color:var(--coral)}
+.num span{display:block;font-size:14px;margin-top:8px}
+.mbody p{font-size:18px;line-height:1.7;margin:0 0 22px;max-width:64ch}
+.mcols{display:grid;gap:40px;margin:56px 0}
+.mcols ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.mcols li{padding-left:18px;position:relative;font-size:16px}
+.mcols li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--coral)}
+.mopp{border-top:1px solid var(--ink)}
+.mopp div{padding:18px 0;border-bottom:1px solid var(--line)}
+.mopp b{font-family:"Vend Sans",sans-serif;font-size:20px;font-weight:600;display:block;margin-bottom:4px}
+.mnav{display:grid;gap:12px;margin-top:56px;border-top:1px solid var(--line);padding-top:24px}
+.mnav a{text-decoration:none;display:block;min-height:44px}
+.mnav b{display:block;font-family:"Vend Sans",sans-serif;font-size:20px;font-weight:600;letter-spacing:-.02em}
+.auth{font-size:12px;color:var(--mute);margin-top:32px}
+.areas{margin:56px 0 0}
+.agrid{display:grid;gap:32px;margin-top:20px}
+.agrid strong{display:block;font-family:"Vend Sans",sans-serif;font-size:20px;font-weight:600;letter-spacing:-.02em;margin:12px 0 4px}
+.agrid ul,.onde ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.agrid li,.onde li{padding-left:18px;position:relative;font-size:16px}
+.agrid li::before,.onde li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--coral)}
+.onde{margin-top:48px}
+@media(min-width:760px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.agrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;text-underline-offset:5px}
+@media(min-width:760px){.mhero .ill{margin:16px 0 0}.nums{grid-template-columns:repeat(3,minmax(0,1fr))}.mcols{grid-template-columns:repeat(2,minmax(0,1fr))}.mnav{grid-template-columns:1fr 1fr}.mnav a.nx{text-align:right}}
+</style>
+<div id="pm" role="dialog" aria-modal="true" aria-labelledby="pmT"><div class="box"><div class="row"><span class="k kh"><svg class="ico s" aria-hidden="true"><use href="#i-criatividade"/></svg>Prompt da imagem</span><button class="x" id="pmX" aria-label="Fechar">Fechar ✕</button></div><h3 id="pmT"></h3><p class="il" style="font-size:13px;color:var(--mute);margin:0">Gerada por IA a partir do guide visual da 11ag (coleção Além do Visível) e verificada pela criação antes de publicar.</p><pre id="pmP"></pre><div class="row"><button class="cta" id="pmC" style="margin-top:0;border:0">Copiar prompt</button><span class="ok" id="pmOk" aria-live="polite"></span></div></div></div>
+<article id="mat" aria-live="polite"><div class="mwrap" id="matIn"></div></article>
+<footer><span>11ag / 11 em Ponto · Uso interno da 11ag, não compartilhe fora da agência. · Escrita por Claude a partir de fontes públicas, revisada pela criação. Capas geradas com IA.</span><span id="foot">2026</span></footer>
+
+<script>
+/* 11 em Ponto · camada de dados estática: lê data/db.json (gerado pelo agente semanal) */
+(()=>{let P=null;const L=()=>P||(P=fetch('/data/db.json',{cache:'no-cache'}).then(r=>r.json()));
+const D=(c,id,v)=>({id,exists:!!v,data:()=>v});
+const db={doc(path){const[c,id]=path.split('/');const g=async()=>{const j=await L();return D(c,id,(j[c]||{})[id])};return{get:g,onSnapshot(cb,err){g().then(cb,err||(()=>{}));return()=>{}}}},
+ collection(c){let f=null,dir='asc',n=1e9;const q={orderBy(a,b){f=a;dir=b||'asc';return q},limit(k){n=k;return q},
+  onSnapshot(cb,err){L().then(j=>{let a=Object.entries(j[c]||{}).map(([id,v])=>D(c,id,v));if(f)a.sort((x,y)=>{const p=x.data()[f],r=y.data()[f];return (p<r?-1:p>r?1:0)*(dir==='desc'?-1:1)});cb({docs:a.slice(0,n),metadata:{fromCache:false}})},err||(()=>{}));return()=>{}}};return q}};
+window.claude={use:async n=>n==='db'?db:null}})();
+</script>
+<script>
+{
+const CLIENTS=[["todos","Todos"],["itau","Itaú"],["boticario","Boticário"],["seara","Seara"],["totvs","TOTVS"],["moet","Moët Hennessy"]];
+const CN=Object.fromEntries(CLIENTS);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const href=u=>/^https:\/\//.test(String(u||''))?esc(u):'';
+const img=u=>/^(https:\/\/|\/_blob\/)/.test(String(u||''))?String(u):'';
+const $=id=>document.getElementById(id);
+const two=n=>String(n).padStart(2,'0');
+const lab=x=>`Edição ${two(x?.numero??1)}`+(x?.numero===0?' · Lançamento':'');
+let eds=[],cur=null,client='todos',site={};
+if(!CN[client])client='todos';
+
+$('chips').innerHTML=CLIENTS.map(([k,v])=>`<button class="chip" data-c="${k}" aria-pressed="${k===client}">${v}</button>`).join('');
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;client=b.dataset.c;try{localStorage.setItem('oep-client',client)}catch(_){}for(const c of $('chips').children)c.setAttribute('aria-pressed',c.dataset.c===client);render()});
+
+const coverOf=e=>{if(e?.capa&&img(e.capa.url))return e.capa;const R=site.capasReserva||[];if(!R.length)return null;const ri=Math.max(0,(e?.numero??1)-1)%R.length,r=R[ri];return {...r,ri,res:true,alt:r.titulo,credito:'Capa de arquivo da coleção Além do Visível.'}};
+const has=a=>client==='todos'||(a||[]).includes(client);
+const srcs=l=>(l||[]).map(f=>href(f.url)?`<li><a href="${href(f.url)}">${esc(f.nome)} ↗</a></li>`:`<li>${esc(f.nome)}</li>`).join('');
+
+const ICO=(n,c='ico')=>`<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const FICO={emergente:'faisca',crescendo:'movimento',saturando:'prazo'};
+const PR={};let prN=0;
+const aiTag=(p,t,ref)=>{let b='';if(p||ref){const k='p'+(++prN);PR[k]={p,t,ref};b=`<button data-pr="${k}">prompt</button>`}return `<span class="ai"><span><i class="lg">Gerada por </i>IA · guide 11ag · verificada pela criação</span>${b}</span>`};
+const HEX=/^#[0-9a-f]{6}$/i;
+const lum=x=>{const n=parseInt(x.slice(1),16);const c=[n>>16,n>>8&255,n&255].map(v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4});return .2126*c[0]+.7152*c[1]+.0722*c[2]};
+function ill(m,ref){if(!m)return '';const t=m.tipo||'conceito';const src=m.fonte&&href(m.fonte.url)?`<a href="${href(m.fonte.url)}">fonte ↗</a>`:esc(m.fonte?.nome||'');
+ if(t==='cor'&&HEX.test(m.hex||'')){const ink=lum(m.hex)>.35?'#002160':'#FDFAE7';return `<figure class="ill sw" style="background:${m.hex};color:${ink}"><span class="k">${esc(m.rotulo||'Referência de cor')}</span><b>${esc(m.nome)}</b><span>${esc(m.codigo||'')} · ${esc(m.hex.toUpperCase())}</span></figure><span class="il">${esc(m.nota||'')}${src?` · ${src}`:''}</span>`}
+ if(t==='referencia'){return (img(m.url)?`<figure class="ill"><img src="${esc(img(m.url))}" alt="${esc(m.alt||'')}" loading="lazy"></figure>`:`<a class="ill ref" href="${href(m.fonte?.url)||'#'}"><span class="k">Referência</span><b>${esc(m.titulo||'Ver a imagem original')}</b><span>Ver na fonte ↗</span></a>`)+`<span class="il">${esc(m.credito||'Imagem de referência')}${src?` · ${src}`:''}</span>`}
+ const s=m.selo;let selo='';
+ if(s&&img(s.url))selo=`<img class="selo" src="${esc(img(s.url))}" alt="${esc(s.alt||'')}" loading="lazy">`;
+ else if(s&&HEX.test(s.hex||''))selo=`<span class="selo chip" role="img" aria-label="${esc((s.codigo||'')+' '+(s.nome||''))}"><i style="background:${s.hex}"></i><span><b>${esc(s.codigo||'')}</b>${esc(s.nome||'')}</span></span>`;
+ return img(m.url)?`<figure class="ill">${aiTag(m.prompt,m.titulo,ref)}${selo}<img src="${esc(img(m.url))}" alt="${esc(m.alt||'')}" loading="lazy"></figure>`:''}
+addEventListener('scroll',()=>document.body.classList.toggle('scr',scrollY>160),{passive:true});
+function render(){
+  if(!cur)return;
+  const e=cur,S=e.sinais||[],c=coverOf(e),n=two(e.numero??1),L=lab(e);
+  const im=$('cimg');
+  if(c&&im.dataset.src!==c.url){im.classList.remove('on');im.onload=()=>im.classList.add('on');im.dataset.src=c.url;im.src=img(c.url);im.alt=c.alt||c.titulo||''}
+  {const v=$('cvid'),vs=c.video&&img(c.video);if(v.dataset.src!==(vs||'')){v.dataset.src=vs||'';v.classList.remove('on');if(vs&&!matchMedia('(prefers-reduced-motion: reduce)').matches){v.oncanplay=()=>{v.classList.add('on');v.play().catch(()=>{})};v.src=vs}else{v.removeAttribute('src');v.load()}}}
+  $('barK').textContent=L;
+  $('toArq').onclick=()=>document.getElementById('arquivo').scrollIntoView({behavior:'smooth'});
+  $('heroK').textContent=`11ag / 11 em Ponto / ${L}`;
+  $('lede').textContent=e.manchete||'';
+  $('per').textContent=e.periodo||'';
+  $('foot').textContent=`${e.periodo||''} / ${L}`;
+  $('caiTag').innerHTML=c?aiTag(c.prompt,'Capa: '+(c.titulo||''),c.res?`reserva-${c.ri}`:`${e.id}-capa`):'';$('capt').innerHTML=c?`<b>Capa: ${esc(c.titulo)}</b>${c.conceito?` · ${esc(c.conceito)}`:''}${c.credito?` · ${esc(c.credito)}`:''}`:'';
+  $('sigs').innerHTML=S.map((s,i)=>`<article class="sig ${has(s.clientes)?'':'dim'}">
+    <div>${ill(s.imagem,`${e.id}-s${i+1}`)}<span class="k kh">${ICO(FICO[s.forca]||'faisca','ico s')}${two(i+1)} / ${esc(s.forca)}</span><h3>${esc(s.titulo)}</h3>${s.imagem?.titulo&&(s.imagem.tipo||'conceito')==='conceito'?`<span class="il">Imagem: ${esc(s.imagem.titulo)}</span>`:''}</div>
+    <div class="b"><p style="font-size:17px">${esc(s.oque)}</p>
+      <div class="why"><span class="k">Por que importa</span>${esc(s.porque)}</div>
+      <a class="more" href="#${esc(e.id)}-s${i+1}">Ler a matéria →</a>
+      <ul class="src">${srcs(s.fontes)}</ul>
+      <div class="tags">${(s.clientes||[]).map(k=>`<span class="tag">${esc(CN[k]||k)}</span>`).join('')}</div></div>
+  </article>`).join('');
+  const rimg=o=>{const m=o?.imagem;if(!m)return '';const cr=`<span class="rcr">${esc(m.credito||'Imagem de referência')}${m.fonte&&href(m.fonte.url)?` · <a href="${href(m.fonte.url)}">fonte ↗</a>`:''}</span>`;return img(m.url)?`<figure class="rimg"><img src="${esc(img(m.url))}" alt="${esc(m.alt||'')}" loading="lazy"></figure>${cr}`:(m.fonte&&href(m.fonte.url)?`<a class="rimg rref" href="${href(m.fonte.url)}"><span class="k">Imagem real</span><b>Ver na fonte ↗</b></a>${cr}`:'')};
+const rule=(lab,o,cls='',ic='faisca')=>o?`<div class="rule ${cls}">${rimg(o)}<span class="k kh">${ICO(ic,'ico s')}${lab}</span><strong>${esc(o.titulo)}</strong><p>${esc(o.texto)}</p><ul class="src">${srcs(o.fontes)}</ul></div>`:'';
+  $('rules').innerHTML=rule('Sinal pequeno',e.olho,'','faisca')+rule('Alerta de saturação',e.saturacao,'alert','cuidado')+rule('Ativação da semana',e.ativacao,'','evento');
+  const O=(e.oportunidades||[]).filter(o=>client==='todos'||o.cliente===client);
+  $('opps').innerHTML=O.length?O.map(o=>`<div class="opp"><span class="c">${esc(CN[o.cliente]||o.cliente)}</span><span class="k s">${esc(o.sinal)}</span><p>${esc(o.movimento)}</p></div>`).join(''):`<div class="opp"><p>Nenhuma oportunidade para este cliente nesta edição.</p></div>`;
+  const link=href(site.url)?`${site.url}#${e.id}`:'(link da página)';
+  $('post').textContent=`☕ 11 em Ponto · ${L} · ${e.periodo}\n${e.manchete||''}\n\n`+S.map((s,i)=>`${i+1}. ${s.titulo}`).join('\n')+`\n\nOportunidades por cliente e fontes: ${link}`;
+  $('mail').textContent=`Assunto: 11 em Ponto · ${L} · ${e.periodo}\n\nOi, time.\n\n${e.manchete||''}\n\n`+S.map((s,i)=>`${i+1}. ${s.titulo}\n${s.oque}\nPor que importa: ${s.porque}`).join('\n\n')+`\n\nOportunidades\n`+(e.oportunidades||[]).map(o=>`• ${CN[o.cliente]||o.cliente}: ${o.movimento}`).join('\n')+`\n\nEdição completa, com fontes: ${link}\n\nThiago`;
+  $('arch').innerHTML=eds.map(x=>{const cv=coverOf(x);return `<li><button data-id="${esc(x.id)}"><span class="th" style="position:relative;display:block">${cv?`<span class="thai">IA</span><img src="${esc(img(cv.url))}" alt="" loading="lazy">`:''}</span><span class="k">${lab(x)} / ${esc(x.periodo)}${x.id===e.id?' / <span class="cur">lendo</span>':''}</span><span class="t">${esc(x.manchete||'')}</span></button></li>`}).join('');
+}
+const parseH=()=>{const h=location.hash.slice(1);const m=h.match(/^(.+)-s([1-9])$/);return m?{ed:m[1],s:+m[2]}:{ed:h,s:0}};
+let DB=null;const MC={};
+function pick(id,keep){cur=eds.find(x=>x.id===id)||eds[0]||null;if(cur){$('ed').value=cur.id;if(!keep&&location.hash.slice(1)!==cur.id)history.replaceState(null,'','#'+cur.id)}render()}
+async function route(){const r=parseH();if(!eds.length)return;
+ if(!r.s){document.body.classList.remove('reading');if(r.ed&&r.ed!==cur?.id&&eds.some(x=>x.id===r.ed))pick(r.ed);return}
+ if(r.ed!==cur?.id)pick(r.ed,true);const e=cur,s=(e?.sinais||[])[r.s-1];if(!s){location.hash=e.id;return}
+ document.body.classList.add('reading');scrollTo(0,0);const key=`${e.id}-s${r.s}`;
+ const box=$('matIn');box.innerHTML=matHTML(e,s,r.s,MC[key]||null,!MC[key]);
+ if(!MC[key]&&DB){try{const d=await DB.doc('materias/'+key).get();MC[key]=d.exists?d.data():{};}catch(_){MC[key]={}}if(parseH().s===r.s)box.innerHTML=matHTML(e,s,r.s,MC[key],false)}}
+const AREAS=[["criacao","Para criação","criatividade"],["planejamento","Para planejamento","planejamento"],["atendimento","Para atendimento","escuta"],["producao","Para produção","producao"],["business","Para business","expansao"]];
+function areasHTML(m){const A=m.areas||(m.paraCriacao?{criacao:m.paraCriacao}:{});const L=AREAS.filter(([k])=>(A[k]||[]).length);if(!L.length)return '';
+ return `<div class="areas"><span class="k kh">${ICO('encontro')}E a 11ag com isso?</span><div class="agrid">${L.map(([k,t,ic])=>`<div class="rule">${ICO(ic)}<strong>${t}</strong><ul>${A[k].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div>`}
+function matHTML(e,s,n,m,loading){const S=e.sinais||[];const fx=[...(s.fontes||[]),...((m&&m.fontesExtra)||[])];
+ const O=(e.oportunidades||[]).filter(o=>(s.clientes||[]).includes(o.cliente));
+ const pv=n>1?`<a href="#${esc(e.id)}-s${n-1}"><span class="k">← Sinal ${two(n-1)}</span><b>${esc(S[n-2].titulo)}</b></a>`:'<span></span>';
+ const nx=n<S.length?`<a class="nx" href="#${esc(e.id)}-s${n+1}"><span class="k">Sinal ${two(n+1)} →</span><b>${esc(S[n].titulo)}</b></a>`:`<a class="nx" href="#${esc(e.id)}"><span class="k">Fim dos sinais →</span><b>Voltar à edição</b></a>`;
+ const body=loading?'<p class="auth">Carregando a matéria…</p>':(m&&m.corpo?`<p class="mlede">${esc(m.lede)}</p>
+  ${(m.numeros||[]).length?`<div class="nums">${m.numeros.map(x=>`<div class="num"><b>${esc(x.valor)}</b><span>${esc(x.rotulo)}</span></div>`).join('')}</div>`:''}
+  <div class="mbody">${m.corpo.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+  ${areasHTML(m)}${(m.riscos||[]).length?`<div class="rule alert onde"><span class="k kh">${ICO('cuidado','ico s')}Onde dá ruim</span><ul>${m.riscos.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}`:`<p class="mlede">${esc(s.oque)}</p><div class="mbody" style="margin-top:24px"><p>${esc(s.porque)}</p></div>`);
+ return `<a class="back" href="#${esc(e.id)}">← ${esc(lab(e))}</a>
+  <div class="mhero">${ill(s.imagem,`${e.id}-s${n}`)}</div>
+  <span class="k" style="display:block;margin-top:28px">Sinal ${two(n)} / ${esc(s.forca)}${m&&m.leitura?` · ${esc(m.leitura)} de leitura`:''}</span>
+  <h1>${esc(s.titulo)}</h1>${body}
+  ${O.length?`<div style="margin-top:56px"><span class="k kh">${ICO('impacto','ico s')}Oportunidades ligadas</span><div class="mopp" style="margin-top:14px">${O.map(o=>`<div><b>${esc(CN[o.cliente]||o.cliente)}</b>${esc(o.movimento)}</div>`).join('')}</div></div>`:''}
+  <div style="margin-top:48px"><span class="k kh">${ICO('conteudo','ico s')}Fontes</span><ul class="src" style="margin-top:12px">${srcs(fx)}</ul></div>
+  <p class="auth">${esc((m&&m.autoria)||'Escrita por IA a partir das fontes listadas. Revisada pela criação da 11ag.')}</p>
+  <nav class="mnav" aria-label="Outros sinais">${pv}${nx}</nav>`}
+$('ed').addEventListener('change',e=>pick(e.target.value));
+$('arch').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b){pick(b.dataset.id);scrollTo({top:0,behavior:'smooth'})}});
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pr]');if(!b)return;e.preventDefault();const r=PR[b.dataset.pr];if(!r)return;$('pmT').textContent=r.t||'Imagem';$('pmP').textContent=r.p||'Carregando o prompt…';$('pm').classList.add('on');document.body.classList.add('pmo');$('pmX').focus();if(!r.p&&r.ref&&DB){DB.doc('prompts/'+r.ref).get().then(async d=>{const x=d.exists?d.data():null;let base='';if(x?.base){try{const bd=await DB.doc('prompts/'+x.base).get();base=bd.exists?(bd.data().texto||''):''}catch(_){}}r.p=x?.texto?base+x.texto:'Prompt não registrado para esta imagem.';$('pmP').textContent=(x?.modelo?`Modelo: ${x.modelo}\n\n`:'')+r.p}).catch(()=>{$('pmP').textContent='Não foi possível carregar o prompt agora.'})}});
+const pmClose=()=>{$('pm').classList.remove('on');document.body.classList.remove('pmo')};$('pmX').addEventListener('click',pmClose);$('pm').addEventListener('click',e=>{if(e.target.id==='pm')pmClose()});addEventListener('keydown',e=>{if(e.key==='Escape')pmClose()});
+$('pmC').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('pmP').textContent);$('pmOk').textContent='Copiado.'}catch(_){$('pmOk').textContent='Selecione o texto e copie.'}setTimeout(()=>$('pmOk').textContent='',3000)});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const k=b.dataset.copy;try{await navigator.clipboard.writeText($(k).textContent);$(k+'-ok').textContent='Copiado.'}catch(_){$(k+'-ok').textContent='Selecione o texto e copie.'}setTimeout(()=>$(k+'-ok').textContent='',3000)});
+
+(async()=>{
+  const db=await claude.use("db");DB=db;
+  if(!db){$('per').textContent='Não foi possível carregar as edições.';return}
+  const timer=setTimeout(()=>{if(!eds.length)$('per').textContent='As edições ainda não carregaram. Verifique a conexão.'},10000);
+  db.doc("config/site").onSnapshot(d=>{site=d.exists?d.data():{};render()},()=>{});
+  db.collection("editions").orderBy("data","desc").limit(200).onSnapshot(snap=>{
+    if(!snap.metadata.fromCache)clearTimeout(timer);
+    eds=snap.docs.map(d=>({id:d.id,...d.data()}));
+    if(!eds.length){$('per').textContent='Nenhuma edição publicada ainda.';return}
+    $('ed').innerHTML=eds.map(x=>`<option value="${esc(x.id)}">${lab(x)}</option>`).join('');
+    {const r=parseH();if(r.s){pick(r.ed,true);route()}else pick(cur?.id||r.ed)}
+  },()=>{clearTimeout(timer);$('per').textContent='Não foi possível carregar as edições agora.'});
+})();
+}
+</script>
+</body>
+</html>
