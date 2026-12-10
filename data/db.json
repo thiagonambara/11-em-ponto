@@ -1,4 +1,40 @@
 {
+ "config": {
+  "site": {
+   "capasReserva": [
+    {
+     "conceito": "Coleção Além do Visível · Criação",
+     "titulo": "Dar forma ao que ainda não existe",
+     "url": "/_blob/356a60f77e530d3bde98cd88b0bda05f.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Planejamento",
+     "titulo": "Enxergar antes de avançar",
+     "url": "/_blob/fdea12abdb6460b258ac30ff1abf0b09.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · 3D",
+     "titulo": "Do plano à presença",
+     "url": "/_blob/6572b2724a0e2abfbcf83ceadac6ee42.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Atendimento",
+     "titulo": "Escutar para conectar",
+     "url": "/_blob/dd6d9d0eb27765319a3d3cedda242e65.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Produção",
+     "titulo": "A precisão que sustenta",
+     "url": "/_blob/2268bdaad464a1f4d7872073f7c52161.jpg"
+    },
+    {
+     "conceito": "Coleção Além do Visível · Novos negócios",
+     "titulo": "Abrir novas possibilidades",
+     "url": "/_blob/9eafd055c8e9de637bcc282a8d7bc8fb.jpg"
+    }
+   ]
+  }
+ },
  "editions": {
   "2026-12-07": {
    "ativacao": {
@@ -41,6 +77,105 @@
     }
    ],
    "manchete": "A semana em que o \"feito por gente\" virou flex e esquecer o rótulo de IA passou a custar alcance.",
+   "mesa": {
+    "fonte": "Repositório Criativo · REFS",
+    "intro": "16 refs entraram no Repositório Criativo nesta semana. Seis passaram no filtro: tem link, tem motivo e serve pra alguma conta.",
+    "periodo": "1 – 7 dez 2026",
+    "refs": [
+     {
+      "autor": "@lucascnerd",
+      "clientes": [
+       "itau"
+      ],
+      "data": "05/12",
+      "link": "https://www.instagram.com/p/DglcMTKMBF4/",
+      "mecanismo": [
+       "participação do público",
+       "interação física"
+      ],
+      "nota": "Ativação de Duna: Parte Três na CCXP26, com o público passando por provas pra disputar o trono de Arrakis. Mecânica conhecida, cenografia fazendo o trabalho pesado.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af8120b020da295af4425a",
+      "plataforma": "Instagram",
+      "salvoPor": "Thiago",
+      "tipo": "vídeo",
+      "titulo": "Arrakis virou fila de desafio"
+     },
+     {
+      "autor": "@degrossidesign",
+      "clientes": [
+       "seara"
+      ],
+      "data": "02/12",
+      "link": "https://www.instagram.com/reel/DgdeGOChF2G/",
+      "mecanismo": [
+       "POV invertido",
+       "erro proposital"
+      ],
+      "nota": "Identidade do restaurante Virado SP: letreiro invertido e o V virando seta. O post diz que é finalista do Brasil Design Awards.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af81b4b017e79dc7c2f553",
+      "plataforma": "Instagram",
+      "salvoPor": "Primo",
+      "tipo": "vídeo",
+      "titulo": "O letreiro de cabeça pra baixo"
+     },
+     {
+      "autor": "@pantonebr",
+      "clientes": [
+       "boticario"
+      ],
+      "data": "03/12",
+      "link": "https://www.instagram.com/p/Dgf7zmCI1OW/",
+      "mecanismo": [],
+      "nota": "A conta brasileira da Pantone apresentando a Cor do Ano 2027. Útil pra ter a fonte certa na mão antes que o cliente mande o print de um fake.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af8110ab03d8bead632e21",
+      "plataforma": "Instagram",
+      "salvoPor": "Thiago",
+      "tipo": "carrossel",
+      "titulo": "Aqua Splash, agora oficial"
+     },
+     {
+      "autor": "@designfromhuman",
+      "clientes": [],
+      "data": "07/12",
+      "link": "https://www.instagram.com/reel/Dgqc7MIhHwe/",
+      "mecanismo": [],
+      "nota": "Rian Dutra provoca: com a Muse, IA da Meta, assumindo a criação, o valor sai da informação e vai pro olhar de cada um. É tese dele, não dado.",
+      "notion": "https://app.notion.com/p/4300aac7f3af8104bc40ff6bb1fa4d64",
+      "plataforma": "Instagram",
+      "salvoPor": "Primo",
+      "tipo": "vídeo",
+      "titulo": "Se a IA cria, o olhar vira o produto"
+     },
+     {
+      "autor": "@gruporadaretv",
+      "clientes": [
+       "totvs"
+      ],
+      "data": "07/12",
+      "link": "https://www.instagram.com/p/DgpKhc1nNzr/",
+      "mecanismo": [],
+      "nota": "O Portal Radar cita pesquisas da Amex GBT e da ExpoPlatform: custo por participante em alta em 2027, com speed networking e hosted buyers ganhando espaço. Quem vende estande vai ter que provar retorno.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af818e9c19c5e09cec838a",
+      "plataforma": "Instagram",
+      "salvoPor": "",
+      "tipo": "imagem",
+      "titulo": "Feira mais cara, ROI na mesa"
+     },
+     {
+      "autor": "@hugorodriguess",
+      "clientes": [],
+      "data": "01/12",
+      "link": "https://www.instagram.com/p/DgbCF_MmGLQ/",
+      "mecanismo": [],
+      "nota": "Hugo Rodrigues destrincha slopaganda, slop de IA mais propaganda, que o carrossel apresenta como palavra do ano 2026 da Oxford University Press. Vale checar na fonte antes de citar em deck.",
+      "notion": "https://app.notion.com/p/42e0aac7f3af8109a9a5e9002efa2979",
+      "plataforma": "Instagram",
+      "salvoPor": "",
+      "tipo": "carrossel",
+      "titulo": "Slopaganda ganhou nome"
+     }
+    ]
+   },
    "numero": 0,
    "olho": {
     "fontes": [
@@ -255,142 +390,248 @@
      "titulo": "A máquina de versões chegou"
     }
    ],
-   "titulo": "Edição #00",
-   "mesa": {
-    "fonte": "Repositório Criativo · REFS",
-    "intro": "16 refs entraram no Repositório Criativo nesta semana. Seis passaram no filtro: tem link, tem motivo e serve pra alguma conta.",
-    "periodo": "1 – 7 dez 2026",
-    "refs": [
+   "titulo": "Edição #00"
+  },
+  "2026-12-10": {
+   "ativacao": {
+    "fontes": [
      {
-      "autor": "@lucascnerd",
-      "clientes": [
-       "itau"
-      ],
-      "data": "05/12",
-      "link": "https://www.instagram.com/p/DglcMTKMBF4/",
-      "mecanismo": [
-       "participação do público",
-       "interação física"
-      ],
-      "nota": "Ativação de Duna: Parte Três na CCXP26, com o público passando por provas pra disputar o trono de Arrakis. Mecânica conhecida, cenografia fazendo o trabalho pesado.",
-      "notion": "https://app.notion.com/p/42f0aac7f3af8120b020da295af4425a",
-      "plataforma": "Instagram",
-      "salvoPor": "Thiago",
-      "tipo": "vídeo",
-      "titulo": "Arrakis virou fila de desafio"
-     },
-     {
-      "autor": "@degrossidesign",
-      "clientes": [
-       "seara"
-      ],
-      "data": "02/12",
-      "link": "https://www.instagram.com/reel/DgdeGOChF2G/",
-      "mecanismo": [
-       "POV invertido",
-       "erro proposital"
-      ],
-      "nota": "Identidade do restaurante Virado SP: letreiro invertido e o V virando seta. O post diz que é finalista do Brasil Design Awards.",
-      "notion": "https://app.notion.com/p/42f0aac7f3af81b4b017e79dc7c2f553",
-      "plataforma": "Instagram",
-      "salvoPor": "Primo",
-      "tipo": "vídeo",
-      "titulo": "O letreiro de cabeça pra baixo"
-     },
-     {
-      "autor": "@pantonebr",
-      "clientes": [
-       "boticario"
-      ],
-      "data": "03/12",
-      "link": "https://www.instagram.com/p/Dgf7zmCI1OW/",
-      "mecanismo": [],
-      "nota": "A conta brasileira da Pantone apresentando a Cor do Ano 2027. Útil pra ter a fonte certa na mão antes que o cliente mande o print de um fake.",
-      "notion": "https://app.notion.com/p/42f0aac7f3af8110ab03d8bead632e21",
-      "plataforma": "Instagram",
-      "salvoPor": "Thiago",
-      "tipo": "carrossel",
-      "titulo": "Aqua Splash, agora oficial"
-     },
-     {
-      "autor": "@designfromhuman",
-      "clientes": [],
-      "data": "07/12",
-      "link": "https://www.instagram.com/reel/Dgqc7MIhHwe/",
-      "mecanismo": [],
-      "nota": "Rian Dutra provoca: com a Muse, IA da Meta, assumindo a criação, o valor sai da informação e vai pro olhar de cada um. É tese dele, não dado.",
-      "notion": "https://app.notion.com/p/4300aac7f3af8104bc40ff6bb1fa4d64",
-      "plataforma": "Instagram",
-      "salvoPor": "Primo",
-      "tipo": "vídeo",
-      "titulo": "Se a IA cria, o olhar vira o produto"
-     },
-     {
-      "autor": "@gruporadaretv",
-      "clientes": [
-       "totvs"
-      ],
-      "data": "07/12",
-      "link": "https://www.instagram.com/p/DgpKhc1nNzr/",
-      "mecanismo": [],
-      "nota": "O Portal Radar cita pesquisas da Amex GBT e da ExpoPlatform: custo por participante em alta em 2027, com speed networking e hosted buyers ganhando espaço. Quem vende estande vai ter que provar retorno.",
-      "notion": "https://app.notion.com/p/42f0aac7f3af818e9c19c5e09cec838a",
-      "plataforma": "Instagram",
-      "salvoPor": "",
-      "tipo": "imagem",
-      "titulo": "Feira mais cara, ROI na mesa"
-     },
-     {
-      "autor": "@hugorodriguess",
-      "clientes": [],
-      "data": "01/12",
-      "link": "https://www.instagram.com/p/DgbCF_MmGLQ/",
-      "mecanismo": [],
-      "nota": "Hugo Rodrigues destrincha slopaganda, slop de IA mais propaganda, que o carrossel apresenta como palavra do ano 2026 da Oxford University Press. Vale checar na fonte antes de citar em deck.",
-      "notion": "https://app.notion.com/p/42e0aac7f3af8109a9a5e9002efa2979",
-      "plataforma": "Instagram",
-      "salvoPor": "",
-      "tipo": "carrossel",
-      "titulo": "Slopaganda ganhou nome"
+      "nome": "Adweek: Pinterest Predicts 2027",
+      "url": "https://www.adweek.com/brand-marketing/pinterest-predicts-a-2027-of-beans-glitter-and-grown-up-sleepovers-ulta-and-diet-coke-are-in/"
      }
-    ]
-   }
-  }
- },
- "config": {
-  "site": {
-   "capasReserva": [
+    ],
+    "imagem": {
+     "alt": "Mosaico de fotos do Pinterest Predicts 2027: pijama xadrez lilás na grama, maquiagem colorida, torrada com feijão branco e piquenique com lustres na árvore.",
+     "credito": "Imagem: Pinterest via Adweek",
+     "fonte": {
+      "nome": "Adweek",
+      "url": "https://www.adweek.com/brand-marketing/pinterest-predicts-a-2027-of-beans-glitter-and-grown-up-sleepovers-ulta-and-diet-coke-are-in/"
+     },
+     "url": "/_blob/75bc60d7c363213a7bdb1226f12b5bcc.jpg"
+    },
+    "texto": "Em 11 e 12/dez, em Nova York, o Pinterest transforma o relatório de tendências num pop-up: a Diet Coke monta uma festa do pijama retrô, a Ulta faz retrato de fada com glitter e o Chase Freedom vende lanche de estrada por região. Relatório que vira lugar. Copiável amanhã.",
+    "titulo": "Pinterest: The Great Offline"
+   },
+   "capa": {
+    "alt": "Agulha de bússola azul-marinho gigante deitada numa planície marfim sob um céu azul; uma pessoa de costas, à direita, puxa um fio coral amarrado à ponta.",
+    "conceito": "Uma agulha de bússola gigante, caída como monumento. Uma pessoa pequena a vira com um fio coral, e a sombra da agulha aponta pra outro lado: quem decide o rumo é a pessoa, não o ímã.",
+    "credito": "Ilustração gerada com IA (Nano Banana 2.1 via Higgsfield) na linguagem da coleção Além do Visível.",
+    "titulo": "Quem escolhe o norte agora é a gente",
+    "url": "/_blob/d65934e8249e21dfa5228ab31fc9190b.jpg"
+   },
+   "data": "2026-12-10",
+   "fontes_extra": [
     {
-     "conceito": "Coleção Além do Visível · Criação",
-     "titulo": "Dar forma ao que ainda não existe",
-     "url": "/_blob/356a60f77e530d3bde98cd88b0bda05f.jpg"
+     "nome": "Fast Company Brasil: Minecraft lidera o ranking",
+     "url": "https://fastcompanybrasil.com/money/minecraft-lidera-ranking-produtos-mais-buscados-google-2026/"
     },
     {
-     "conceito": "Coleção Além do Visível · Planejamento",
-     "titulo": "Enxergar antes de avançar",
-     "url": "/_blob/fdea12abdb6460b258ac30ff1abf0b09.jpg"
-    },
-    {
-     "conceito": "Coleção Além do Visível · 3D",
-     "titulo": "Do plano à presença",
-     "url": "/_blob/6572b2724a0e2abfbcf83ceadac6ee42.jpg"
-    },
-    {
-     "conceito": "Coleção Além do Visível · Atendimento",
-     "titulo": "Escutar para conectar",
-     "url": "/_blob/dd6d9d0eb27765319a3d3cedda242e65.jpg"
-    },
-    {
-     "conceito": "Coleção Além do Visível · Produção",
-     "titulo": "A precisão que sustenta",
-     "url": "/_blob/2268bdaad464a1f4d7872073f7c52161.jpg"
-    },
-    {
-     "conceito": "Coleção Além do Visível · Novos negócios",
-     "titulo": "Abrir novas possibilidades",
-     "url": "/_blob/9eafd055c8e9de637bcc282a8d7bc8fb.jpg"
+     "nome": "Retail Insider: Pinterest Predicts 2027",
+     "url": "https://retail-insider.com/retail-insider/2026/12/pinterest-predicts-2027-individuality-offline-experiences-and-new-retail-trends/"
     }
-   ]
+   ],
+   "manchete": "A semana em que a IA virou vitrine, o algoritmo perdeu o controle remoto e estande de evento aprendeu a vender.",
+   "numero": 1,
+   "olho": {
+    "fontes": [
+     {
+      "nome": "Blog do Google Brasil",
+      "url": "https://blog.google/intl/pt-br/do-minecraft-ao-crocs-do-relampago-mcqueen-os-produtos-mais-buscados-de-2026/"
+     }
+    ],
+    "imagem": {
+     "alt": "Arte oficial \"Os mais buscados do Google\", com ícones de feltro: celular, árvore de Natal, fone, tênis e presentes.",
+     "credito": "Imagem: Google Brasil via blog do Google",
+     "fonte": {
+      "nome": "Blog do Google Brasil",
+      "url": "https://blog.google/intl/pt-br/do-minecraft-ao-crocs-do-relampago-mcqueen-os-produtos-mais-buscados-de-2026/"
+     },
+     "url": "/_blob/527152f290f3073d1d8185f6b2ea527a.jpg"
+    },
+    "texto": "O Floratta Red, do Boticário, ficou em 8º entre os 100 produtos mais buscados do Google Brasil em 2026, dois lugares atrás do body splash da WePink. Perfume de presente disputando busca com iPhone e PlayStation. Taí um argumento pronto.",
+    "titulo": "Floratta Red no top 10 do Google"
+   },
+   "oportunidades": [
+    {
+     "cliente": "itau",
+     "movimento": "Levantar como o Itaú aparece quando alguém pergunta pra IA sobre cartão, investimento ou conta, e chegar com esse diagnóstico antes do planejamento 2027.",
+     "sinal": "Ser recomendado"
+    },
+    {
+     "cliente": "boticario",
+     "movimento": "Floratta Red no top 10 do Google é munição: propor ação de presente de última hora pros 34% que só compram em dezembro, com cara de carinho e preço de lembrança.",
+     "sinal": "Natal das prioridades"
+    },
+    {
+     "cliente": "seara",
+     "movimento": "Transformar a loja da CCXP26 em case de venda: levantar o que saiu e quanto, e usar como argumento pros eventos de 2027.",
+     "sinal": "Ativação boa agora vende"
+    },
+    {
+     "cliente": "totvs",
+     "movimento": "Pitch de conteúdo pra TOTVS aparecer nas respostas de IA sobre gestão e ERP. É tecnologia falando de tecnologia, o terreno dela.",
+     "sinal": "Ser recomendado"
+    },
+    {
+     "cliente": "moet",
+     "movimento": "Réveillon offline: experiência com o celular guardado, pra um público que cansou do feed e quer viver a noite, não postar.",
+     "sinal": "Algoritmo sem controle + doomscrolling"
+    }
+   ],
+   "periodo": "7 – 10 dez 2026",
+   "saturacao": {
+    "fontes": [
+     {
+      "nome": "Meio & Mensagem: as marcas na CCXP26",
+      "url": "https://www.meioemensagem.com.br/midia/ccxp26-marcas-levarao-festival"
+     }
+    ],
+    "imagem": {
+     "alt": "Linha de cappuccinos da 3 Corações com as cores das quatro Casas de Hogwarts, em caixas, latas e cápsulas, ao lado de uma caneca amarela.",
+     "credito": "Imagem: 3 Corações via Meio & Mensagem",
+     "fonte": {
+      "nome": "Meio & Mensagem",
+      "url": "https://www.meioemensagem.com.br/midia/ccxp26-marcas-levarao-festival"
+     },
+     "url": "/_blob/fc5176f986332365f8fdc870fd97414f.jpg"
+    },
+    "texto": "Na CCXP26, Hogwarts estava na HBO Max (estande de mais de 1.000 m²), no cappuccino das Casas da 3 Corações, na coleção licenciada da Shein e nos Funko. Quando quatro marcas usam a mesma franquia no mesmo pavilhão, ninguém lembra quem pagou o licenciamento.",
+    "titulo": "Harry Potter em todo estande"
+   },
+   "sinais": [
+    {
+     "clientes": [
+      "totvs",
+      "itau"
+     ],
+     "fontes": [
+      {
+       "nome": "The Keyword: previsão da WPP Media",
+       "url": "https://www.thekeyword.co/news/wpp-media-global-ad-forecast"
+      },
+      {
+       "nome": "Agile Brand Guide: visibilidade em IA",
+       "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-8-2026/"
+      }
+     ],
+     "forca": "crescendo",
+     "imagem": {
+      "alt": "Campo infinito de pilares marfim iguais sob céu azul-marinho; um feixe de luz azul dobra no ar e ilumina só um pilar coral, o único com sombra, segurado por uma mão.",
+      "tipo": "conceito",
+      "titulo": "A luz que escolhe um",
+      "url": "/_blob/eb72737b938b90a45fc3d31e9cca0988.jpg"
+     },
+     "oque": "Em 7/dez, a WPP Media previu que anúncio dentro de resposta de IA salta de US$ 9,8 bi em 2026 pra US$ 22,9 bi em 2027. E o Google já põe anúncio de busca dentro do AI Overviews e do AI Mode.",
+     "porque": "Ninguém mais procura a marca: pergunta pra máquina. Se o cliente não aparece na resposta, não existe na conversa. E isso se resolve com conteúdo, reputação e PR, não só com mídia.",
+     "titulo": "Ser recomendado é a nova mídia"
+    },
+    {
+     "clientes": [
+      "boticario",
+      "seara"
+     ],
+     "fontes": [
+      {
+       "nome": "Blog do Google Brasil: Mais Buscados 2026",
+       "url": "https://blog.google/intl/pt-br/do-minecraft-ao-crocs-do-relampago-mcqueen-os-produtos-mais-buscados-de-2026/"
+      },
+      {
+       "nome": "Meio & Mensagem: os 100 mais buscados",
+       "url": "https://www.meioemensagem.com.br/midia/os-100-itens-mais-buscados-no-google-em-2026"
+      }
+     ],
+     "forca": "crescendo",
+     "imagem": {
+      "alt": "Pilha alta de caixas de presente azul-marinho à esquerda; à direita, uma caixa marfim pequena e aberta guarda uma mesa iluminada com duas pessoas sentadas juntas.",
+      "tipo": "conceito",
+      "titulo": "A caixa pequena cabe mais",
+      "url": "/_blob/e0a9da88197971d9bd97a952d8565107.jpg"
+     },
+     "oque": "No Mais Buscados 2026 do Google Brasil, de 2/dez, o Floratta Red do Boticário ficou em 8º e o body splash da WePink em 6º. O Google descreve um Natal mais íntimo, com gasto médio previsto de R$ 550 e 34% comprando só em dezembro.",
+     "porque": "O brasileiro chega a dezembro sem saber o que dar e com o bolso curto. Presente pequeno, de autocuidado e com cara de carinho ganha de presentão.",
+     "titulo": "Natal das prioridades"
+    },
+    {
+     "clientes": [
+      "boticario",
+      "moet",
+      "itau"
+     ],
+     "fontes": [
+      {
+       "nome": "Adweek: Pinterest Predicts 2027",
+       "url": "https://www.adweek.com/brand-marketing/pinterest-predicts-a-2027-of-beans-glitter-and-grown-up-sleepovers-ulta-and-diet-coke-are-in/"
+      },
+      {
+       "nome": "Latin Times: festas do pijama e mídia física",
+       "url": "https://www.latintimes.com/pinterest-2027-adult-sleepovers-hobby-hangs-physical-media-602407"
+      }
+     ],
+     "forca": "emergente",
+     "imagem": {
+      "alt": "Um objeto azul-marinho enorme, como um controle remoto sem botões, afunda numa planície clara; uma pessoa de costas leva um cobertor rumo a barracas coral iluminadas.",
+      "tipo": "conceito",
+      "titulo": "O controle virou ruína",
+      "url": "/_blob/61d69b4596e28091793418d680c9978b.jpg"
+     },
+     "oque": "O Pinterest Predicts 2027, lançado em 8/dez, diz que as pessoas cansaram de deixar o algoritmo escolher por elas. Salvamentos de \"festa do pijama de adulto\" subiram 240% e de \"aventura sem plano\", 395%.",
+     "porque": "Gosto próprio e programa offline viraram status. Marca que empurra tendência pronta perde pra marca que dá ferramenta pra pessoa montar a dela.",
+     "titulo": "O algoritmo perdeu o controle remoto"
+    },
+    {
+     "clientes": [
+      "seara",
+      "boticario"
+     ],
+     "fontes": [
+      {
+       "nome": "Meio & Mensagem: as marcas na CCXP26",
+       "url": "https://www.meioemensagem.com.br/midia/ccxp26-marcas-levarao-festival"
+      },
+      {
+       "nome": "Legião dos Heróis: 10 ativações da CCXP26",
+       "url": "https://www.legiaodosherois.com.br/lista/ccxp26-10-ativacoes-que-voce-nao-pode-deixar-de-visitar-no-evento.html"
+      }
+     ],
+     "forca": "crescendo",
+     "imagem": {
+      "alt": "Uma estrutura marfim de estande se abre como caixa de papelão e vira balcão; pacotinhos coral saem por ele e caem numa mão aberta.",
+      "tipo": "conceito",
+      "titulo": "O estande que se desdobra em balcão",
+      "url": "/_blob/f64f9780014fbbf5ac9f682d76238b05.jpg"
+     },
+     "oque": "Na CCXP26, de 3 a 6/dez, estande virou loja: a Seara vendeu pizza e iscas da linha Air Fryer, a 3 Corações lançou cappuccino de Harry Potter pra comprar ali mesmo e a Shein estreou com mais de 6 mil itens.",
+     "porque": "O fã quer levar alguma coisa pra casa. Ativação que só rende foto perde pra ativação que fatura, e o cliente vai começar a cobrar venda na mesma planilha do engajamento.",
+     "titulo": "Ativação boa agora vende"
+    },
+    {
+     "clientes": [
+      "itau",
+      "moet"
+     ],
+     "fontes": [
+      {
+       "nome": "Euronews: Merriam-Webster escolhe doomscrolling",
+       "url": "https://euronews.com/2026/12/08/merriam-webster-announces-its-depressing-word-of-the-year-for-2026"
+      },
+      {
+       "nome": "Smithsonian: as palavras do ano de 2026",
+       "url": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-doomscrolling-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/"
+      }
+     ],
+     "forca": "crescendo",
+     "imagem": {
+      "alt": "Uma fita vertical de painéis azul-marinho cai num abismo; uma mão fecha um livro marfim e, ali, os painéis viram degraus coral subindo para um horizonte pêssego.",
+      "tipo": "conceito",
+      "titulo": "Fechar o livro para a rolagem",
+      "url": "/_blob/fd9c6ef296af0ab47934b67b07c9dea9.jpg"
+     },
+     "oque": "Em 8/dez, o Merriam-Webster escolheu \"doomscrolling\" como palavra do ano. Fecha uma lista que já tinha \"mogging\" (Collins), \"maxxing\" (Dictionary.com), \"slopaganda\" (Oxford) e \"human\" (Cambridge).",
+     "porque": "Quando o dicionário diz que o feed faz mal, marca que só disputa mais rolagem vira parte do problema. Quem oferece pausa, ou ri da pressão de otimizar tudo, ganha simpatia.",
+     "titulo": "Até o dicionário cansou do feed"
+    }
+   ],
+   "titulo": "Edição #01"
   }
  },
  "materias": {
@@ -665,6 +906,296 @@
     "Medir só performance mata a ideia."
    ],
    "sinal": 5
+  },
+  "2026-12-10-s1": {
+   "areas": {
+    "atendimento": [
+     "Perguntar pra IA sobre o cliente e levar o print na próxima reunião.",
+     "Priorizar TOTVS e Itaú, onde a decisão começa numa pergunta."
+    ],
+    "business": [
+     "Vender diagnóstico de presença em IA como porta de entrada.",
+     "Posicionar a 11ag como quem cria o que vale ser citado."
+    ],
+    "criacao": [
+     "Escrever pensando em ser citado: frase clara, nome próprio, prova concreta.",
+     "Experiência que gera conversa real alimenta a resposta da IA mais que banner."
+    ],
+    "planejamento": [
+     "Incluir \"como a IA descreve a marca\" no diagnóstico de todo cliente.",
+     "Usar a previsão da WPP pra justificar verba de conteúdo e PR em 2027."
+    ],
+    "producao": [
+     "Todo case publicado com texto, dados e créditos legíveis pra máquina.",
+     "Checklist de site e perfis atualizados a cada entrega grande."
+    ]
+   },
+   "corpo": [
+    "Em 7 de dezembro, a WPP Media revisou pra cima a previsão do mercado: a publicidade global cresce 11% em 2026, chegando a US$ 1,3 trilhão, e 8,5% em 2027. A linha que mais acelera é a busca generativa, anúncio dentro de resposta de IA: US$ 9,8 bilhões em 2026, US$ 22,9 bilhões em 2027 e mais de US$ 120 bilhões em 2030. O Google já põe anúncios de busca dentro do AI Overviews e do AI Mode.",
+    "A leitura da WPP: a busca está saindo da palavra-chave pra conversa, e do consumidor pro agente que compra por ele. A maioria dos anunciantes ainda não tem roteiro pra isso, e a disputa passa a ser por ser recomendado, não só encontrado. No mesmo dia, seis de dez lançamentos de martech vendiam alguma forma de medir presença em resposta de IA. Um caso: uma oficina nos EUA saiu de 18 pra 44 aparições em cada 100 respostas em menos de um mês, com a ressalva de que é um caso só, sem grupo de comparação.",
+    "Pra gente, isso muda o briefing. Se a IA resume a marca em duas linhas, essas duas linhas são construídas por tudo que existe sobre ela: conteúdo, imprensa, avaliação, site. Ou seja, criação, PR e experiência voltam a pesar mais que o leilão."
+   ],
+   "edicao": "2026-12-10",
+   "fontesExtra": [
+    {
+     "nome": "PPC Land: WPP Media sobe previsão pra 11%",
+     "url": "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/"
+    }
+   ],
+   "lede": "O anúncio que mais cresce no mundo não aparece numa página de resultados: aparece no meio da resposta que a IA dá pro seu cliente.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Anúncio em busca generativa previsto pra 2027",
+     "valor": "US$22,9bi"
+    },
+    {
+     "rotulo": "Crescimento da publicidade global em 2026",
+     "valor": "11%"
+    },
+    {
+     "rotulo": "Lançamentos de martech de 7/dez sobre presença em IA",
+     "valor": "6 de 10"
+    }
+   ],
+   "riscos": [
+    "Ferramenta de medição ainda é instável: a mesma pergunta muda de resposta no mesmo dia.",
+    "Comprar anúncio na resposta sem reputação por trás é pagar pra ser ignorado.",
+    "Promessa de \"aparecer no ChatGPT\" vira golpe fácil de vender. Cuidado com fornecedor."
+   ],
+   "sinal": 1
+  },
+  "2026-12-10-s2": {
+   "areas": {
+    "atendimento": [
+     "Levar o 8º lugar do Floratta Red pro Boticário esta semana.",
+     "Oferecer à Seara uma ação de ceia simples e afetiva pra reta final."
+    ],
+    "business": [
+     "Pacote \"reta final de Natal\" pros clientes de varejo em 2027.",
+     "Dado público do Google vira abertura de conversa com prospect."
+    ],
+    "criacao": [
+     "Peça de última hora: \"ainda dá tempo\" com afeto, não com desespero.",
+     "Embalagem e cartão contam mais que o produto quando o presente é pequeno."
+    ],
+    "planejamento": [
+     "Usar o ranking do Google como prova de força de marca do Boticário.",
+     "Mapear a jornada de quem compra em cima da hora: dúvida, não preço."
+    ],
+    "producao": [
+     "Ativação rápida de PDV pra última semana: montagem leve e reaproveitável.",
+     "Kit de presente pronto exige estoque e logística combinados já."
+    ]
+   },
+   "corpo": [
+    "Em 2 de dezembro, o Google Brasil publicou os 100 produtos mais buscados de 2026, medindo buscas de janeiro a outubro. O top 5 é Minecraft, passagens aéreas, PlayStation 5, iPhone 17 e iPhone 16. Logo depois vêm o body splash da WePink, em 6º, e o Floratta Red, do Boticário, em 8º. O Crocs do Relâmpago McQueen apareceu em 31º.",
+    "O Google fala em \"Natal das prioridades\": festas mais íntimas, foco em afeto e compra mais pensada, com gasto médio previsto de R$ 550. 60% das pessoas sempre compram presente, mas quase metade não sabe o que dar quando dezembro começa e 34% só começam a comprar em dezembro. O ano, segundo o próprio Google, foi de autocuidado e nostalgia.",
+    "A leitura pra marcas é clara: presente de autocuidado, pequeno e com assinatura afetiva está ganhando a disputa. E tem uma janela enorme de gente decidindo em cima da hora, que precisa de ajuda pra escolher, não de mais um catálogo."
+   ],
+   "edicao": "2026-12-10",
+   "fontesExtra": [
+    {
+     "nome": "Fast Company Brasil: Minecraft lidera o ranking",
+     "url": "https://fastcompanybrasil.com/money/minecraft-lidera-ranking-produtos-mais-buscados-google-2026/"
+    }
+   ],
+   "lede": "O Google mostrou o que o brasileiro procurou em 2026, e no meio de Minecraft, passagem e iPhone tem um perfume do Boticário.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Posição do Floratta Red no ranking do Google",
+     "valor": "8º"
+    },
+    {
+     "rotulo": "Gasto médio previsto no Natal",
+     "valor": "R$550"
+    },
+    {
+     "rotulo": "Começam a comprar só em dezembro",
+     "valor": "34%"
+    }
+   ],
+   "riscos": [
+    "Ranking mede busca, não venda: não vender como faturamento.",
+    "A WePink está na frente do Floratta Red: o concorrente direto também cresceu.",
+    "Janela curta: depois do dia 24, a ideia perde o sentido."
+   ],
+   "sinal": 2
+  },
+  "2026-12-10-s3": {
+   "areas": {
+    "atendimento": [
+     "Levar pro Boticário a ideia de oficina de beleza com resultado único.",
+     "Mostrar à Moët o formato \"noite entre amigos\" como alternativa ao evento grande."
+    ],
+    "business": [
+     "Formato \"relatório que vira lugar\" pode ser produto da 11ag pra clientes com dados.",
+     "Ativação íntima custa menos e mede mais permanência."
+    ],
+    "criacao": [
+     "Ativação com estação de customização: a pessoa sai com uma peça dela.",
+     "Menos \"siga a tendência\", mais \"faça do seu jeito\" no texto."
+    ],
+    "planejamento": [
+     "Território 2027: encontro offline em pequeno grupo, não multidão.",
+     "Usar o Predicts como dado de apoio em briefing de Boticário e Moët."
+    ],
+    "producao": [
+     "Oficina personalizada exige insumo, monitor e tempo por pessoa: orçar certo.",
+     "Prever fluxo menor e mais longo por visitante no layout."
+    ]
+   },
+   "corpo": [
+    "Em 8 de dezembro, o Pinterest lançou o Predicts 2027. A tese é que as pessoas estão cansadas de um mar de coisas iguais e querem voltar a escolher as próprias obsessões, sem o algoritmo mandando. O relatório se baseia em mais de 80 bilhões de buscas por mês, com IA apontando sinais e gente fazendo a seleção final. O Pinterest diz que acertou 90% das previsões nos últimos sete anos.",
+    "Os números puxam pro offline: salvamentos de \"festa do pijama de adulto\" subiram 240% e buscas por pijama combinando entre amigos, 340%. \"Aventura sem plano\" cresceu 395%. A Gen Z puxou 71% das tendências deste ano. E o Pinterest leva isso pra rua: um pop-up de dois dias em Nova York, com Ulta, Diet Coke, Free People e Chase Freedom montando cada tendência como experiência.",
+    "Pra marcas, o recado é que tendência pronta pra copiar perdeu força. Ganha quem oferece material pra pessoa montar a própria versão: personalização, oficina, encontro. Isso é brand experience na veia."
+   ],
+   "edicao": "2026-12-10",
+   "fontesExtra": [
+    {
+     "nome": "Retail Insider: individualidade e experiência offline",
+     "url": "https://retail-insider.com/retail-insider/2026/12/pinterest-predicts-2027-individuality-offline-experiences-and-new-retail-trends/"
+    }
+   ],
+   "lede": "O relatório de tendências do Pinterest pra 2027 tem uma tese desconfortável pra quem vive de tendência: as pessoas querem escolher sozinhas.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Salvamentos de \"aventura sem plano\"",
+     "valor": "+395%"
+    },
+    {
+     "rotulo": "Salvamentos de \"festa do pijama de adulto\"",
+     "valor": "+240%"
+    },
+    {
+     "rotulo": "Tendências puxadas pela Gen Z",
+     "valor": "71%"
+    }
+   ],
+   "riscos": [
+    "É relatório de plataforma vendendo a própria plataforma: cruzar com outro dado.",
+    "Personalização mal feita vira fila e frustração.",
+    "Tendência gringa de pijama precisa de tradução pro Brasil."
+   ],
+   "sinal": 3
+  },
+  "2026-12-10-s4": {
+   "areas": {
+    "atendimento": [
+     "Pedir à Seara os números da loja da CCXP26 pra montar o case.",
+     "Antecipar com o cliente quem opera caixa e estoque."
+    ],
+    "business": [
+     "Vender evento com retorno em venda é o melhor argumento de fee.",
+     "Oferecer gestão de loja temporária como serviço completo."
+    ],
+    "criacao": [
+     "Desenhar o momento da compra como parte da experiência, não como balcão.",
+     "Produto exclusivo do evento é o souvenir que a pessoa paga feliz."
+    ],
+    "planejamento": [
+     "Incluir meta de venda e de produto exclusivo no briefing de evento.",
+     "Medir venda, cadastro e conteúdo juntos, numa planilha só."
+    ],
+    "producao": [
+     "Projeto de estande com caixa, estoque e fila desde o primeiro rascunho.",
+     "Fornecedor de PDV e de meio de pagamento entra na lista de produção."
+    ]
+   },
+   "corpo": [
+    "A CCXP26 aconteceu de 3 a 6 de dezembro, no São Paulo Expo. A Seara, patrocinadora pelo segundo ano, levou um estande de 162 m² feito pela Fanclub, com loja de pizzas, iscas da linha Air Fryer e produtos da parceria com a Netflix, além de app com voucher, troca de cartas de TCG e desafio com o Gaules. A 3 Corações lançou quatro cappuccinos inspirados nas Casas de Hogwarts, à venda no próprio estande.",
+    "A Shein estreou com o pop-up \"Shein Style Lab\", também de 162 m², e mais de 6 mil itens, incluindo coleções licenciadas. A Funko levou cerca de 400 modelos à venda. A HBO Max montou mais de 1.000 m² de Harry Potter.",
+    "O padrão é claro: o estande agora é ponto de venda, lançamento de produto e mídia ao mesmo tempo. Pra quem faz brand experience, isso muda o projeto: caixa, estoque e fila passam a ser parte do conceito, não um problema da produção."
+   ],
+   "edicao": "2026-12-10",
+   "fontesExtra": [
+    {
+     "nome": "Legião dos Heróis: 10 ativações da CCXP26",
+     "url": "https://www.legiaodosherois.com.br/lista/ccxp26-10-ativacoes-que-voce-nao-pode-deixar-de-visitar-no-evento.html"
+    }
+   ],
+   "lede": "Na CCXP26, a pergunta deixou de ser \"quantas fotos o estande rendeu\" e passou a ser \"quanto saiu do caixa\".",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Itens à venda no pop-up da Shein",
+     "valor": "6 mil+"
+    },
+    {
+     "rotulo": "Estande da Seara",
+     "valor": "162 m²"
+    },
+    {
+     "rotulo": "Modelos Funko à venda",
+     "valor": "400"
+    }
+   ],
+   "riscos": [
+    "Estande que vira só loja perde a experiência e vira feira.",
+    "Ruptura de estoque no primeiro dia mata a ativação.",
+    "Venda no evento traz regra fiscal e de licença: checar antes."
+   ],
+   "sinal": 4
+  },
+  "2026-12-10-s5": {
+   "areas": {
+    "atendimento": [
+     "Levar ao Itaú a ideia de conteúdo que alivia, não que alarma.",
+     "Alertar cliente que pede \"viralizar a qualquer custo\"."
+    ],
+    "business": [
+     "Pacote de experiência \"offline\" é diferencial pra 2027.",
+     "Usar a lista dos dicionários como abertura de pitch."
+    ],
+    "criacao": [
+     "Peça que convida a largar o celular, com ironia e sem sermão.",
+     "Brincar com o \"-maxxing\" em português pode render, mas só com timing."
+    ],
+    "planejamento": [
+     "Território \"menos tela, mais vida\" pra Moët e pra fim de ano.",
+     "Medir tempo de experiência, não só alcance."
+    ],
+    "producao": [
+     "Ativação sem tela: guarda-volumes de celular, cenário analógico.",
+     "Prever alternativa ao QR code onde a proposta é desconectar."
+    ]
+   },
+   "corpo": [
+    "Em 8 de dezembro, o Merriam-Webster escolheu \"doomscrolling\" como palavra do ano: passar tempo demais consumindo conteúdo, principalmente notícia, que deixa a pessoa triste, ansiosa ou com raiva. Os outros finalistas foram \"gerrymander\", \"performative\" e \"touch grass\".",
+    "O resto da lista vai na mesma direção. O Collins escolheu \"mogging\", ofuscar alguém, que cresceu 210% em uso no ano. O Dictionary.com foi de \"maxxing\", a mania de otimizar tudo, de cozymaxxing a tokenmaxxing (usar mais IA no trabalho). Oxford ficou com \"slopaganda\" e Cambridge com \"human\", como a gente contou na semana passada.",
+    "Pra marcas, o recado é que o público tem nome pro próprio cansaço. Disputar mais tela e mais rolagem é remar contra a maré. Quem oferece pausa, saída do feed ou humor com a pressão de ser perfeito ganha um lugar mais simpático."
+   ],
+   "edicao": "2026-12-10",
+   "fontesExtra": [
+    {
+     "nome": "CBS Austin: Dictionary.com escolhe maxxing",
+     "url": "https://cbsaustin.com/news/nation-world/maxxing-named-dictionarycom-2026-word-of-the-year-why-internet-slang-maximize-looksmaxxing-tanmaxxing-nonnamaxxing-cozymaxxing-social-media-affordability-data-center-odyssey-unc-definition-viral"
+    }
+   ],
+   "lede": "Os dicionários fecharam 2026 com um diagnóstico em coro: a gente rola demais, otimiza demais e se compara demais.",
+   "leitura": "2 min",
+   "numeros": [
+    {
+     "rotulo": "Anúncio do Merriam-Webster",
+     "valor": "08/12"
+    },
+    {
+     "rotulo": "Uso de \"mogging\" em 2026, segundo o Collins",
+     "valor": "+210%"
+    },
+    {
+     "rotulo": "Dicionários com palavra do ano ligada a tela, IA ou comparação",
+     "valor": "4"
+    }
+   ],
+   "riscos": [
+    "Campanha anti-tela postada na tela vira piada fácil.",
+    "Gíria gringa traduzida no susto soa forçada.",
+    "Tema de saúde mental exige cuidado: não banalizar ansiedade."
+   ],
+   "sinal": 5
   }
  },
  "prompts": {
@@ -695,6 +1226,30 @@
   "2026-12-07-s5": {
    "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
    "texto": "Pure picture, absolutely no words or letters. Conceptual surreal editorial illustration, flat screenprint color masses with fine grain and halftone, long hard shadows, risograph poster feel, palette only navy #002160, coral #F8485E, ivory #FDFAE7, peach #F98E83, luminous blue #2D5BDF, mist blue #D5E1F5. In the left foreground one solid ivory asymmetric polyhedron sculpture stands on a navy plinth, touched by a single cropped ivory hand, under hard light. The impossible surprise: its long shadow does not fall as one shape but fans out across a vast mist blue plain into dozens of slightly different copies of the same polyhedron in coral, peach and luminous blue, multiplying in neat rows toward the far horizon like an endless production line. Only the original is touched by a hand. Ground planes cut at 11 degrees. Breathing space top right."
+  },
+  "2026-12-10-capa": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. ONE original conceptual editorial illustration, landscape 3:2. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Not photoreal CGI, not glossy 3D render. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83, rose #F8C7C3. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree cuts, lots of breathing room, keep the upper-left and lower-right corners calm (an AI label and a small color seal may sit there). NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: An enormous flat navy compass needle lies across a vast ivory plain under a luminous blue sky, like a fallen monument. One blank-headed navy silhouette seen from behind, small, at the right third, holds a thin coral thread tied to the needle's tip and calmly turns the giant needle toward an open mist blue horizon. The impossible surprise: the needle's long hard shadow points in a completely different direction from the needle itself, as if the person and not the magnet decides the way. Breathing space on the left."
+  },
+  "2026-12-10-s1": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. ONE original conceptual editorial illustration, landscape 3:2. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Not photoreal CGI, not glossy 3D render. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83, rose #F8C7C3. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree cuts, lots of breathing room, keep the upper-left and lower-right corners calm (an AI label and a small color seal may sit there). NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: Endless rows of identical ivory pillars stand on a mist blue plain under a deep navy sky, receding to the horizon, all the same height, shadowless. A single broad beam of luminous blue light descends from the sky and impossibly bends at a sharp 11-degree angle midway, searching, to land only on one coral pillar at the right third. Only that chosen coral pillar casts a long hard navy shadow. A cropped ivory hand at the lower right steadies the base of the coral pillar. Calm open sky on the left."
+  },
+  "2026-12-10-s2": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. ONE original conceptual editorial illustration, landscape 3:2. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Not photoreal CGI, not glossy 3D render. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83, rose #F8C7C3. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree cuts, lots of breathing room, keep the upper-left and lower-right corners calm (an AI label and a small color seal may sit there). NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: On a quiet navy floor stands a towering, slightly leaning stack of huge identical navy gift boxes in cold shadow on the left. At the right third, one small ivory box sits open, and inside it, impossibly larger than the box, is a warm tiny interior: a small round table under a coral glow with two blank-headed silhouettes seen from behind sitting close together. Scale paradox: the small open box holds more warmth and space than the giant stack. Long hard shadows, peach and rose light spilling out of the small box."
+  },
+  "2026-12-10-s3": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. ONE original conceptual editorial illustration, landscape 3:2. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Not photoreal CGI, not glossy 3D render. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83, rose #F8C7C3. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree cuts, lots of breathing room, keep the upper-left and lower-right corners calm (leave both corners completely empty, no marks, no seals, no labels). NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: A giant flat navy object shaped like a simple rectangular remote control, without any buttons or symbols, lies half sunk and abandoned in a mist blue plain like an ancient ruin, overgrown with soft grain. Away from it, at the right third, small hand-made coral, peach and rose fabric tents and pillow forts glow warmly on the plain, and one blank-headed silhouette seen from behind walks toward them carrying a folded blanket. The ruin casts a long cold shadow; the tents glow from within. Luminous blue sky, open space on the left."
+  },
+  "2026-12-10-s4": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. ONE original conceptual editorial illustration, landscape 3:2. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Not photoreal CGI, not glossy 3D render. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83, rose #F8C7C3. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree cuts, lots of breathing room, keep the upper-left and lower-right corners calm (leave both corners completely empty, no marks, no seals, no labels). NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: A clean ivory exhibition stand, a geometric box structure on a navy floor under a luminous blue sky, impossibly unfolds itself like a cardboard box opening outward: its walls fold down into a long market counter cut at 11 degrees. From its open interior a calm stream of small identical coral parcels flows out along the counter and lands in one cropped ivory hand reaching in at the lower right third. Hard light, long shadows of the folding walls, breathing space top left."
+  },
+  "2026-12-10-s5": {
+   "modelo": "Nano Banana 2.1 via Higgsfield · 2K · 3:2",
+   "texto": "Pure picture, absolutely no words or letters. ONE original conceptual editorial illustration, landscape 3:2. VISUAL LANGUAGE: conceptual, abstract, surreal, quietly mysterious. One strong spatial paradox. Bold geometric flat screenprint color masses, planar architectural depth, unexpected scale, long precise hard shadows, fine tactile grain and halftone stipple gradients on every surface, like a risograph / screenprint poster. Not photoreal CGI, not glossy 3D render. HUMAN PRESENCE only as sparse anonymous fragments (a cropped hand with simple plausible five fingers) or one blank-headed silhouette seen from behind; no faces. PALETTE ONLY (choose 4-5): navy #002160, coral #F8485E, ivory #FDFAE7, luminous blue #2D5BDF, light blue #8EAFE8, mist blue #D5E1F5, deep coral #B92E48, peach #F98E83, rose #F8C7C3. No yellow, green, purple, neon. COMPOSITION: rule-of-thirds focal point, golden 61.8/38.2 mass balance, shallow 11-degree cuts, lots of breathing room, keep the upper-left and lower-right corners calm (leave both corners completely empty, no marks, no seals, no labels). NO typography, letters, numbers, logos, screens, robots, icons, arrows, charts, lightning bolts, stars. SCENE: An endless vertical ribbon of identical small navy panels falls from the top of a luminous blue sky into a deep navy chasm, like an infinite scroll. At the edge of the chasm on the right third, one cropped ivory hand gently closes a plain ivory book with blank covers. The impossible surprise: where the book closes, the falling ribbon freezes mid-air and its panels turn into calm ivory and coral steps rising toward a soft peach horizon. Long hard shadows, grain, open calm space top left."
   }
  }
 }
