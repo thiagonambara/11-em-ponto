@@ -14,4 +14,4 @@ Publicar uma edição nova = atualizar `data/db.json`, adicionar as mídias em `
 
 Estrutura padrão da página, nesta ordem: header fixo (logo com ponteiros, slogan, edição + período, "Arquivo ↓") · título + manchete + período + botão · capa estática com legenda e rótulo de IA · 5 sinais (imagem, força, clientes, "Ler a matéria →", fontes) · Radar com foto real (sinal pequeno, saturação, ativação) · Da Mesa (refs do Repositório Criativo, se a edição tiver `mesa`) · Oportunidades por cliente · Arquivo · rodapé. Matéria por sinal em `#AAAA-MM-DD-sN`.
 
-Referência: tag git `v0` e versão `1796939846-1c85` do artifact. Mudança de estrutura só com pedido do Thiago; o agente semanal mexe só em `data/db.json` e `_blob/`.
+Referência: branch `v0` no GitHub (congelada) e versão `1796939846-1c85` do artifact. Mudança de estrutura só com pedido do Thiago; o agente semanal mexe só em `data/db.json` e `_blob/`.
