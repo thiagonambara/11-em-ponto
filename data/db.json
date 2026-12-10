@@ -255,7 +255,106 @@
      "titulo": "A máquina de versões chegou"
     }
    ],
-   "titulo": "Edição #00"
+   "titulo": "Edição #00",
+   "mesa": {
+    "fonte": "Repositório Criativo · REFS",
+    "intro": "16 refs entraram no Repositório Criativo nesta semana. Seis passaram no filtro: tem link, tem motivo e serve pra alguma conta.",
+    "periodo": "1 – 7 dez 2026",
+    "refs": [
+     {
+      "autor": "@lucascnerd",
+      "clientes": [
+       "itau"
+      ],
+      "data": "05/12",
+      "link": "https://www.instagram.com/p/DglcMTKMBF4/",
+      "mecanismo": [
+       "participação do público",
+       "interação física"
+      ],
+      "nota": "Ativação de Duna: Parte Três na CCXP26, com o público passando por provas pra disputar o trono de Arrakis. Mecânica conhecida, cenografia fazendo o trabalho pesado.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af8120b020da295af4425a",
+      "plataforma": "Instagram",
+      "salvoPor": "Thiago",
+      "tipo": "vídeo",
+      "titulo": "Arrakis virou fila de desafio"
+     },
+     {
+      "autor": "@degrossidesign",
+      "clientes": [
+       "seara"
+      ],
+      "data": "02/12",
+      "link": "https://www.instagram.com/reel/DgdeGOChF2G/",
+      "mecanismo": [
+       "POV invertido",
+       "erro proposital"
+      ],
+      "nota": "Identidade do restaurante Virado SP: letreiro invertido e o V virando seta. O post diz que é finalista do Brasil Design Awards.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af81b4b017e79dc7c2f553",
+      "plataforma": "Instagram",
+      "salvoPor": "Primo",
+      "tipo": "vídeo",
+      "titulo": "O letreiro de cabeça pra baixo"
+     },
+     {
+      "autor": "@pantonebr",
+      "clientes": [
+       "boticario"
+      ],
+      "data": "03/12",
+      "link": "https://www.instagram.com/p/Dgf7zmCI1OW/",
+      "mecanismo": [],
+      "nota": "A conta brasileira da Pantone apresentando a Cor do Ano 2027. Útil pra ter a fonte certa na mão antes que o cliente mande o print de um fake.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af8110ab03d8bead632e21",
+      "plataforma": "Instagram",
+      "salvoPor": "Thiago",
+      "tipo": "carrossel",
+      "titulo": "Aqua Splash, agora oficial"
+     },
+     {
+      "autor": "@designfromhuman",
+      "clientes": [],
+      "data": "07/12",
+      "link": "https://www.instagram.com/reel/Dgqc7MIhHwe/",
+      "mecanismo": [],
+      "nota": "Rian Dutra provoca: com a Muse, IA da Meta, assumindo a criação, o valor sai da informação e vai pro olhar de cada um. É tese dele, não dado.",
+      "notion": "https://app.notion.com/p/4300aac7f3af8104bc40ff6bb1fa4d64",
+      "plataforma": "Instagram",
+      "salvoPor": "Primo",
+      "tipo": "vídeo",
+      "titulo": "Se a IA cria, o olhar vira o produto"
+     },
+     {
+      "autor": "@gruporadaretv",
+      "clientes": [
+       "totvs"
+      ],
+      "data": "07/12",
+      "link": "https://www.instagram.com/p/DgpKhc1nNzr/",
+      "mecanismo": [],
+      "nota": "O Portal Radar cita pesquisas da Amex GBT e da ExpoPlatform: custo por participante em alta em 2027, com speed networking e hosted buyers ganhando espaço. Quem vende estande vai ter que provar retorno.",
+      "notion": "https://app.notion.com/p/42f0aac7f3af818e9c19c5e09cec838a",
+      "plataforma": "Instagram",
+      "salvoPor": "",
+      "tipo": "imagem",
+      "titulo": "Feira mais cara, ROI na mesa"
+     },
+     {
+      "autor": "@hugorodriguess",
+      "clientes": [],
+      "data": "01/12",
+      "link": "https://www.instagram.com/p/DgbCF_MmGLQ/",
+      "mecanismo": [],
+      "nota": "Hugo Rodrigues destrincha slopaganda, slop de IA mais propaganda, que o carrossel apresenta como palavra do ano 2026 da Oxford University Press. Vale checar na fonte antes de citar em deck.",
+      "notion": "https://app.notion.com/p/42e0aac7f3af8109a9a5e9002efa2979",
+      "plataforma": "Instagram",
+      "salvoPor": "",
+      "tipo": "carrossel",
+      "titulo": "Slopaganda ganhou nome"
+     }
+    ]
+   }
   }
  },
  "config": {

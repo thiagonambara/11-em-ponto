@@ -168,7 +168,7 @@ body.pmo{overflow:hidden}
 .src{list-style:none;margin:0;padding:0;font-size:14px;display:grid;gap:6px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
 .tag{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border:1px solid var(--line)}
-.sig.dim{opacity:.28}
+.sig.dim,.mref.dim{opacity:.28}
 .sig{transition:opacity .3s}
 @media(min-width:960px){.sig{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;padding:64px 0}.sig .b{display:grid;gap:24px;align-content:start}}
 @media(max-width:959px){.sig .b{display:grid;gap:20px}}
@@ -197,11 +197,34 @@ body.pmo{overflow:hidden}
 </div></section>
 
 <style>
+.mesa{display:grid;gap:40px;margin-top:48px}
+.mref{border-top:3px solid var(--ink);padding-top:16px;display:flex;flex-direction:column;gap:10px}
+.mref .mth{margin:0 0 6px;aspect-ratio:4/5;overflow:hidden;background:var(--soft)}
+.mref .mth img{width:100%;height:100%;object-fit:cover;display:block}
+.mref .mbd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 16px;background:var(--ink);color:var(--bg);text-decoration:none}
+.mref .mbd b{font-family:"Vend Sans",sans-serif;font-size:17px;font-weight:600;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mref .mbd span{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;flex:none;opacity:.8}
+.mref strong{display:block;font-family:"Vend Sans",sans-serif;font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.mref p{margin:0;font-size:15px}
+.mref .mec{color:var(--coral)}
+.mref .meta{font-size:12px;color:var(--mute)}
+.mref a.go{font-weight:700;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:640px){.mesa{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
+@media(min-width:1000px){.mesa{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="sec ed" id="mesa" hidden><div class="wrap">
+  <span class="k kh"><svg class="ico" aria-hidden="true"><use href="#i-memoria"/></svg>Da Mesa</span><h2 style="margin-top:16px">O que a 11ag <em>salvou.</em></h2>
+  <p id="mesaI" style="font-size:18px;max-width:60ch;margin:20px 0 0"></p>
+  <div class="mesa" id="mesaG"></div>
+</div></section>
+
+<style>
 .opps{margin-top:48px;border-top:1px solid var(--ink)}
 .opp{display:grid;gap:10px;padding:28px 0;border-bottom:1px solid var(--line)}
 .opp .c{font-family:"Vend Sans",sans-serif;font-size:24px;font-weight:600;letter-spacing:-.02em}
 .opp .s{color:var(--mute)}
 .opp p{margin:0;font-size:17px}
+.oref{display:block;margin-top:10px;font-size:13px;font-weight:600;color:var(--mute)}
 @media(min-width:900px){.opp{grid-template-columns:200px minmax(0,1fr) minmax(0,1.6fr);gap:40px;align-items:baseline}}
 </style>
 <section class="sec ed" style="background:var(--soft)"><div class="wrap">
@@ -354,10 +377,19 @@ function render(){
   const rimg=o=>{const m=o?.imagem;if(!m)return '';const cr=`<span class="rcr">${esc(m.credito||'Imagem de referência')}${m.fonte&&href(m.fonte.url)?` · <a href="${href(m.fonte.url)}">fonte ↗</a>`:''}</span>`;return img(m.url)?`<figure class="rimg"><img src="${esc(img(m.url))}" alt="${esc(m.alt||'')}" loading="lazy"></figure>${cr}`:(m.fonte&&href(m.fonte.url)?`<a class="rimg rref" href="${href(m.fonte.url)}"><span class="k">Imagem real</span><b>Ver na fonte ↗</b></a>${cr}`:'')};
 const rule=(lab,o,cls='',ic='faisca')=>o?`<div class="rule ${cls}">${rimg(o)}<span class="k kh">${ICO(ic,'ico s')}${lab}</span><strong>${esc(o.titulo)}</strong><p>${esc(o.texto)}</p><ul class="src">${srcs(o.fontes)}</ul></div>`:'';
   $('rules').innerHTML=rule('Sinal pequeno',e.olho,'','faisca')+rule('Alerta de saturação',e.saturacao,'alert','cuidado')+rule('Ativação da semana',e.ativacao,'','evento');
+  {const M=e.mesa,R=(M&&M.refs)||[];const sec=$('mesa');sec.hidden=!R.length;if(R.length){
+   $('mesaI').textContent=M.intro||'';
+   $('mesaG').innerHTML=R.map(r=>{const u=href(r.link);const th=img(r.img)?`<figure class="mth"><img src="${esc(img(r.img))}" alt="${esc(r.alt||r.titulo||'')}" loading="lazy"></figure>`:'';
+    return `<article class="mref ${has(r.clientes)?'':'dim'}">${th}<a class="mbd" href="${u||'#'}"><b>${esc(r.autor||'')}</b><span>${esc([r.plataforma,r.tipo].filter(Boolean).join(' · '))}</span></a>
+     ${(r.mecanismo||[]).length?`<span class="k mec">${esc(r.mecanismo.join(' · '))}</span>`:''}<strong>${esc(r.titulo)}</strong><p>${esc(r.nota)}</p>
+     <span class="meta">${esc([r.salvoPor?'Salvo por '+r.salvoPor:'',r.data].filter(Boolean).join(' · '))}</span>
+     ${(r.clientes||[]).length?`<div class="tags">${r.clientes.map(k=>`<span class="tag">${esc(CN[k]||k)}</span>`).join('')}</div>`:''}
+     ${u?`<a class="go" href="${u}">Ver a referência ↗</a>`:''}</article>`}).join('');
+   }}
   const O=(e.oportunidades||[]).filter(o=>client==='todos'||o.cliente===client);
-  $('opps').innerHTML=O.length?O.map(o=>`<div class="opp"><span class="c">${esc(CN[o.cliente]||o.cliente)}</span><span class="k s">${esc(o.sinal)}</span><p>${esc(o.movimento)}</p></div>`).join(''):`<div class="opp"><p>Nenhuma oportunidade para este cliente nesta edição.</p></div>`;
+  $('opps').innerHTML=O.length?O.map(o=>`<div class="opp"><span class="c">${esc(CN[o.cliente]||o.cliente)}</span><span class="k s">${esc(o.sinal)}</span><p>${esc(o.movimento)}${(()=>{const r=(e.mesa?.refs||[]).filter(x=>(x.clientes||[]).includes(o.cliente)&&href(x.link));return r.length?`<span class="oref">Ref da Mesa: ${r.map(x=>`<a href="${href(x.link)}">${esc(x.titulo)} ↗</a>`).join(' · ')}</span>`:''})()}</p></div>`).join(''):`<div class="opp"><p>Nenhuma oportunidade para este cliente nesta edição.</p></div>`;
   const link=href(site.url)?`${site.url}#${e.id}`:'(link da página)';
-  $('post').textContent=`☕ 11 em Ponto · ${L} · ${e.periodo}\n${e.manchete||''}\n\n`+S.map((s,i)=>`${i+1}. ${s.titulo}`).join('\n')+`\n\nOportunidades por cliente e fontes: ${link}`;
+  $('post').textContent=`☕ 11 em Ponto · ${L} · ${e.periodo}\n${e.manchete||''}\n\n`+S.map((s,i)=>`${i+1}. ${s.titulo}`).join('\n')+((e.mesa?.refs||[]).length?`\n\nDa Mesa: `+e.mesa.refs.slice(0,3).map(r=>r.titulo).join(' · '):'')+`\n\nOportunidades por cliente e fontes: ${link}`;
   $('mail').textContent=`Assunto: 11 em Ponto · ${L} · ${e.periodo}\n\nOi, time.\n\n${e.manchete||''}\n\n`+S.map((s,i)=>`${i+1}. ${s.titulo}\n${s.oque}\nPor que importa: ${s.porque}`).join('\n\n')+`\n\nOportunidades\n`+(e.oportunidades||[]).map(o=>`• ${CN[o.cliente]||o.cliente}: ${o.movimento}`).join('\n')+`\n\nEdição completa, com fontes: ${link}\n\nThiago`;
   $('arch').innerHTML=eds.map(x=>{const cv=coverOf(x);return `<li><button data-id="${esc(x.id)}"><span class="th" style="position:relative;display:block">${cv?`<span class="thai">IA</span><img src="${esc(img(cv.url))}" alt="" loading="lazy">`:''}</span><span class="k">${lab(x)} / ${esc(x.periodo)}${x.id===e.id?' / <span class="cur">lendo</span>':''}</span><span class="t">${esc(x.manchete||'')}</span></button></li>`}).join('');
 }
@@ -414,3 +446,5 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy
 </script>
 </body>
 </html>
+
+</body></html>
